@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+<meta charset="UTF-8">
+
+<title>handlers.go - RDoc Documentation</title>
+
+<script type="text/javascript">
+  var rdoc_rel_prefix = "../../../../";
+  var index_rel_prefix = "../../../../";
+</script>
+
+<script src="../../../../js/navigation.js" defer></script>
+<script src="../../../../js/search.js" defer></script>
+<script src="../../../../js/search_index.js" defer></script>
+<script src="../../../../js/searcher.js" defer></script>
+<script src="../../../../js/darkfish.js" defer></script>
+
+<link href="../../../../css/fonts.css" rel="stylesheet">
+<link href="../../../../css/rdoc.css" rel="stylesheet">
+
+
+
+
+<body id="top" role="document" class="file">
+<nav role="navigation">
+  <div id="project-navigation">
+    <div id="home-section" role="region" title="Quick navigation" class="nav-section">
+  <h2>
+    <a href="../../../../index.html" rel="home">Home</a>
+  </h2>
+
+  <div id="table-of-contents-navigation">
+    <a href="../../../../table_of_contents.html#pages">Pages</a>
+    <a href="../../../../table_of_contents.html#classes">Classes</a>
+    <a href="../../../../table_of_contents.html#methods">Methods</a>
+  </div>
+</div>
+
+    <div id="search-section" role="search" class="project-section initially-hidden">
+  <form action="#" method="get" accept-charset="utf-8">
+    <div id="search-field-wrapper">
+      <input id="search-field" role="combobox" aria-label="Search"
+             aria-autocomplete="list" aria-controls="search-results"
+             type="text" name="search" placeholder="Search" spellcheck="false"
+             title="Type to search, Up and Down to navigate, Enter to load">
+    </div>
+
+    <ul id="search-results" aria-label="Search Results"
+        aria-busy="false" aria-expanded="false"
+        aria-atomic="false" class="initially-hidden"></ul>
+  </form>
+</div>
+
+  </div>
+
+  
+
+  <div id="project-metadata">
+    <div id="fileindex-section" class="nav-section">
+  <h3>Pages</h3>
+
+  <ul class="link-list">
+  
+    <li><a href="../../../../Dockerfile.html">Dockerfile</a>
+  
+    <li><a href="../../../../Makefile.html">Makefile</a>
+  
+    <li><a href="../../../../README_md.html">README</a>
+  
+    <li><a href="../../../../cmd/main_go.html">main.go</a>
+  
+    <li><a href="../../../../docker-compose_yaml.html">docker-compose.yaml</a>
+  
+    <li><a href="../../../../go_mod.html">go.mod</a>
+  
+    <li><a href="../../../../go_sum.html">go.sum</a>
+  
+    <li><a href="../../../../internal/components/init_go.html">init.go</a>
+  
+    <li><a href="../../../../internal/config/config_go.html">config.go</a>
+  
+    <li><a href="../../../../internal/domain/channel_go.html">channel.go</a>
+  
+    <li><a href="../../../../internal/domain/errors_go.html">errors.go</a>
+  
+    <li><a href="../../../../internal/domain/event_go.html">event.go</a>
+  
+    <li><a href="../../../../internal/domain/notification_go.html">notification.go</a>
+  
+    <li><a href="../../../../internal/domain/status_go.html">status.go</a>
+  
+    <li><a href="../../../../internal/domain/user_go.html">user.go</a>
+  
+    <li><a href="../../../../internal/migrations/000001_create_notifications_table_down_sql.html">000001_create_notifications_table.down.sql</a>
+  
+    <li><a href="../../../../internal/migrations/000001_create_notifications_table_up_sql.html">000001_create_notifications_table.up.sql</a>
+  
+    <li><a href="../../../../internal/ports/rest/auth/handlers_go.html">handlers.go</a>
+  
+    <li><a href="../../../../internal/ports/rest/auth/handlers_test_go.html">handlers_test.go</a>
+  
+    <li><a href="../../../../internal/ports/rest/auth/mocks/mock_go.html">mock.go</a>
+  
+    <li><a href="../../../../internal/ports/rest/auth/presenters_go.html">presenters.go</a>
+  
+    <li><a href="../../../../internal/ports/rest/eventBroker/handlers_go.html">handlers.go</a>
+  
+    <li><a href="../../../../internal/ports/rest/eventBroker/handlers_test_go.html">handlers_test.go</a>
+  
+    <li><a href="../../../../internal/ports/rest/eventBroker/mocks/mock_go.html">mock.go</a>
+  
+    <li><a href="../../../../internal/ports/rest/eventBroker/presenters_go.html">presenters.go</a>
+  
+    <li><a href="../../../../internal/ports/rest/renderer/render_go.html">render.go</a>
+  
+    <li><a href="../../../../internal/ports/router_go.html">router.go</a>
+  
+    <li><a href="../../../../internal/service/auth/auth_go.html">auth.go</a>
+  
+    <li><a href="../../../../internal/service/auth/auth_test_go.html">auth_test.go</a>
+  
+    <li><a href="../../../../internal/service/auth/mocks/mock_go.html">mock.go</a>
+  
+    <li><a href="../../../../internal/service/events/events_go.html">events.go</a>
+  
+    <li><a href="../../../../internal/service/events/events_test_go.html">events_test.go</a>
+  
+    <li><a href="../../../../internal/service/events/mocks/mock_go.html">mock.go</a>
+  
+    <li><a href="../../../../internal/service/notificationService/email_ch_go.html">email_ch.go</a>
+  
+    <li><a href="../../../../internal/service/notificationService/mocks/mock_notification_channel_go.html">mock_notification_channel.go</a>
+  
+    <li><a href="../../../../internal/service/notificationService/notification_go.html">notification.go</a>
+  
+    <li><a href="../../../../internal/service/notificationService/telegramm_ch_go.html">telegramm_ch.go</a>
+  
+    <li><a href="../../../../internal/service/render/render_go.html">render.go</a>
+  
+    <li><a href="../../../../internal/storage/eventBroker_go.html">eventBroker.go</a>
+  
+    <li><a href="../../../../internal/storage/init_go.html">init.go</a>
+  
+    <li><a href="../../../../internal/storage/tokens_go.html">tokens.go</a>
+  
+    <li><a href="../../../../internal/storage/user_go.html">user.go</a>
+  
+    <li><a href="../../../../pkg/e/e_go.html">e.go</a>
+  
+    <li><a href="../../../../pkg/hash/password_go.html">password.go</a>
+  
+    <li><a href="../../../../pkg/jwt/manager_go.html">manager.go</a>
+  
+    <li><a href="../../../../pkg/jwt/middleware_go.html">middleware.go</a>
+  
+    <li><a href="../../../../templates/bookingForm_html.html">bookingForm.html</a>
+  
+    <li><a href="../../../../templates/bookingList_html.html">bookingList.html</a>
+  
+    <li><a href="../../../../templates/eventBook_html.html">eventBook.html</a>
+  
+    <li><a href="../../../../templates/eventCreate_html.html">eventCreate.html</a>
+  
+    <li><a href="../../../../templates/eventList_html.html">eventList.html</a>
+  
+    <li><a href="../../../../templates/login_html.html">login.html</a>
+  
+    <li><a href="../../../../templates/profile_html.html">profile.html</a>
+  
+    <li><a href="../../../../templates/register_html.html">register.html</a>
+  
+  </ul>
+</div>
+
+  </div>
+</nav>
+
+<main role="main" aria-label="Page internal/ports/rest/eventBroker/handlers.go">
+
+<p>package eventbroker</p>
+
+<p>import (</p>
+
+<pre class="ruby"><span class="ruby-string">&quot;context&quot;</span>
+<span class="ruby-string">&quot;eventBooker/internal/config&quot;</span>
+<span class="ruby-string">&quot;eventBooker/internal/domain&quot;</span>
+
+<span class="ruby-string">&quot;eventBooker/pkg/jwt&quot;</span>
+<span class="ruby-string">&quot;fmt&quot;</span>
+<span class="ruby-string">&quot;net/http&quot;</span>
+<span class="ruby-string">&quot;time&quot;</span>
+
+<span class="ruby-string">&quot;github.com/google/uuid&quot;</span>
+<span class="ruby-string">&quot;github.com/rs/zerolog&quot;</span>
+<span class="ruby-string">&quot;github.com/wb-go/wbf/ginext&quot;</span>
+</pre>
+
+<p>)</p>
+
+<p>//go:generate mockgen -source=handlers.go -destination=mocks/mock.go type EventHandler interface {</p>
+
+<pre>Create(ctx context.Context, event *domain.Event) (uuid.UUID, error)
+ListEvents(ctx context.Context) ([]domain.Event, error)
+Get(ctx context.Context, id uuid.UUID) (*domain.Event, error)
+GetUserNameByID(ctx context.Context, userID uuid.UUID) (string, error)
+GetEmailByUserID(ctx context.Context, userID uuid.UUID) (string, error)
+UpdateUserEmail(ctx context.Context, userID uuid.UUID, email string) error</pre>
+
+<p>}</p>
+
+<p>type BookingHandler interface {</p>
+
+<pre>BookSeat(ctx context.Context, eventID uuid.UUID, userID uuid.UUID, seatID *int) (uuid.UUID, error)
+Confirm(ctx context.Context, bookingID uuid.UUID, userID uuid.UUID) error
+Cancel(ctx context.Context, bookingID uuid.UUID, userID uuid.UUID) error
+ListBookings(ctx context.Context, eventID uuid.UUID) ([]domain.Booking, error)
+CountBookedSeats(ctx context.Context, eventID uuid.UUID) (int, error)
+InsertBookingCancelledEvent(ctx context.Context, event *domain.BookingCancelledEvent) error
+GetContactByBookingID(ctx context.Context, bookingID uuid.UUID) (userEmail string, telegramChatID string, err error)</pre>
+
+<p>}</p>
+
+<p>type Notifier interface {</p>
+
+<pre>NotifyUserBookingCanceled(ctx context.Context, cfg *config.Config, userEmail, userTelegramID string, bookingID uuid.UUID) error</pre>
+
+<p>}</p>
+
+<p>type Handler struct {</p>
+
+<pre class="ruby"><span class="ruby-identifier">logger</span>         <span class="ruby-identifier">zerolog</span>.<span class="ruby-constant">Logger</span>
+<span class="ruby-identifier">cfg</span>            <span class="ruby-operator">*</span><span class="ruby-identifier">config</span>.<span class="ruby-constant">Config</span>
+<span class="ruby-constant">EventHandler</span>   <span class="ruby-constant">EventHandler</span>
+<span class="ruby-constant">BookingHandler</span> <span class="ruby-constant">BookingHandler</span>
+<span class="ruby-identifier">notifier</span>       <span class="ruby-constant">Notifier</span>
+</pre>
+
+<p>}</p>
+
+<p>func NewHandler(cfg *config.Config, logger zerolog.Logger, EventHandler EventHandler,</p>
+
+<pre>BookingHandler BookingHandler, notifier Notifier) *Handler {
+return &amp;Handler{
+        cfg:            cfg,
+        logger:         logger,
+        EventHandler:   EventHandler,
+        BookingHandler: BookingHandler,
+        notifier:       notifier,
+}</pre>
+
+<p>}</p>
+
+<p>// Создание события func (h *Handler) Create(c *ginext.Context) {</p>
+
+<pre>var req EventRequest
+if err := c.ShouldBind(&amp;req); err != nil {
+        h.logger.Error().Err(err).Msg(&quot;[Create] bind error&quot;)
+        c.JSON(http.StatusBadRequest, ginext.H{&quot;error&quot;: err.Error()})
+        return
+}
+h.logger.Info().Interface(&quot;request&quot;, req).Msg(&quot;[Create] incoming request&quot;)
+
+event := &amp;domain.Event{
+        Name:            req.Name,
+        Date:            req.Date,
+        Email:           req.Email,
+        TotalSeats:      req.TotalSeats,
+        RequiresPayment: req.RequiresPayment,
+        BookingTTL:      domain.PgDuration{Duration: time.Duration(req.BookingTTLMinutes) * time.Minute},
+        CreatedAt:       time.Now().UTC(),
+        UpdatedAt:       time.Now().UTC(),
+}
+
+id, err := h.EventHandler.Create(c.Request.Context(), event)
+if err != nil {
+        h.logger.Error().Err(err).Msg(&quot;[Create] service error&quot;)
+        c.JSON(http.StatusInternalServerError, ginext.H{&quot;error&quot;: &quot;failed to create event&quot;})
+        return
+}
+
+c.Redirect(http.StatusSeeOther, fmt.Sprintf(&quot;/events/%s/book&quot;, id.String()))</pre>
+
+<p>}</p>
+
+<p>// Получение события по ID в API (JSON) func (h *Handler) Get(c *ginext.Context) {</p>
+
+<pre>idStr := c.Param(&quot;id&quot;)
+id, err := uuid.Parse(idStr)
+if err != nil {
+        h.logger.Error().Err(err).Msg(&quot;[Get] invalid id&quot;)
+        c.JSON(http.StatusBadRequest, ginext.H{&quot;error&quot;: &quot;invalid id&quot;})
+        return
+}
+h.logger.Info().Str(&quot;event_id&quot;, idStr).Msg(&quot;[Get] fetching event&quot;)
+
+event, err := h.EventHandler.Get(c.Request.Context(), id)
+if err != nil {
+        h.logger.Error().Err(err).Msg(&quot;[Get] service error&quot;)
+        c.JSON(http.StatusNotFound, ginext.H{&quot;error&quot;: &quot;event not found&quot;})
+        return
+}
+
+c.JSON(http.StatusOK, event)</pre>
+
+<p>}</p>
+
+<p>// Бронирование места с SeatID из тела JSON func (h *Handler) BookSeat(c *ginext.Context) {</p>
+
+<pre>var req struct {
+        SeatID int `form:&quot;seat_id&quot; binding:&quot;required,min=1&quot;`
+}
+
+userInfo, exists := jwt.GetUserInfoFromContext(c.Request.Context())
+if !exists {
+        c.JSON(http.StatusUnauthorized, ginext.H{&quot;error&quot;: &quot;unauthorized&quot;})
+        return
+}
+userID := userInfo.UserID
+
+if err := c.ShouldBind(&amp;req); err != nil {
+        h.logger.Error().Err(err).Msg(&quot;[BookSeat] bind error&quot;)
+        c.JSON(http.StatusBadRequest, ginext.H{&quot;error&quot;: err.Error()})
+        return
+}
+
+eventIDStr := c.Param(&quot;id&quot;)
+eventID, err := uuid.Parse(eventIDStr)
+if err != nil {
+        c.JSON(http.StatusBadRequest, ginext.H{&quot;error&quot;: &quot;invalid event id&quot;})
+        return
+}
+
+_, err = h.BookingHandler.BookSeat(c.Request.Context(), eventID, userID, &amp;req.SeatID)
+if err != nil {
+        h.logger.Error().Err(err).Msg(&quot;[BookSeat] service error&quot;)
+        c.JSON(http.StatusInternalServerError, ginext.H{&quot;error&quot;: &quot;failed to book seat&quot;})
+        return
+}
+
+c.Redirect(http.StatusSeeOther, fmt.Sprintf(&quot;/events/%s/bookings&quot;, eventID.String()))</pre>
+
+<p>}</p>
+
+<p>// Подтверждение брони func (h *Handler) Confirm(c *ginext.Context) {</p>
+
+<pre>bookingIDStr := c.Param(&quot;booking_id&quot;)
+userInfo, exists := jwt.GetUserInfoFromContext(c.Request.Context())
+if !exists {
+        c.JSON(http.StatusUnauthorized, ginext.H{&quot;error&quot;: &quot;unauthorized&quot;})
+        return
+}
+userID := userInfo.UserID
+
+bookingID, err := uuid.Parse(bookingIDStr)
+if err != nil {
+        h.logger.Error().Err(err).Msg(&quot;[Confirm] invalid booking id&quot;)
+        c.JSON(http.StatusBadRequest, ginext.H{&quot;error&quot;: &quot;invalid booking id&quot;})
+        return
+}
+h.logger.Info().Str(&quot;booking_id&quot;, bookingIDStr).Msg(&quot;[Confirm] booking confirmation requested&quot;)
+
+err = h.BookingHandler.Confirm(c.Request.Context(), bookingID, userID)
+if err != nil {
+        h.logger.Error().Err(err).Msg(&quot;[Confirm] service error&quot;)
+        c.JSON(http.StatusInternalServerError, ginext.H{&quot;error&quot;: &quot;failed to confirm booking&quot;})
+        return
+}
+
+c.Status(http.StatusNoContent)</pre>
+
+<p>}</p>
+
+<p>// Отмена брони func (h *Handler) Cancel(c *ginext.Context) {</p>
+
+<pre>bookingIDStr := c.Param(&quot;booking_id&quot;)
+userInfo, exists := jwt.GetUserInfoFromContext(c.Request.Context())
+if !exists {
+        c.JSON(http.StatusUnauthorized, ginext.H{&quot;error&quot;: &quot;unauthorized&quot;})
+        return
+}
+userID := userInfo.UserID
+
+bookingID, err := uuid.Parse(bookingIDStr)
+if err != nil {
+        h.logger.Error().Err(err).Msg(&quot;[Cancel] invalid booking id&quot;)
+        c.JSON(http.StatusBadRequest, ginext.H{&quot;error&quot;: &quot;invalid booking id&quot;})
+        return
+}
+h.logger.Info().Str(&quot;booking_id&quot;, bookingIDStr).Msg(&quot;[Cancel] cancel booking requested&quot;)
+
+err = h.BookingHandler.Cancel(c.Request.Context(), bookingID, userID)
+if err != nil {
+        h.logger.Error().Err(err).Msg(&quot;[Cancel] service error&quot;)
+        c.JSON(http.StatusInternalServerError, ginext.H{&quot;error&quot;: &quot;failed to cancel booking&quot;})
+        return
+}
+
+userEmail, telegramID, err := h.BookingHandler.GetContactByBookingID(c.Request.Context(), bookingID)
+if err != nil {
+        h.logger.Error().Err(err).Msg(&quot;Failed to retrieve contact info for cancelled booking&quot;)
+} else {
+        if userEmail != &quot;&quot; || telegramID != &quot;&quot; {
+                event := domain.BookingCancelledEvent{
+                        BookingID:      bookingID,
+                        UserID:         userID,
+                        UserEmail:      userEmail,
+                        TelegramChatID: telegramID,
+                        CancelledAt:    time.Now(),
+                }
+
+                err = h.BookingHandler.InsertBookingCancelledEvent(c.Request.Context(), &amp;event)
+                if err != nil {
+                        h.logger.Error().Err(err).Msg(&quot;Failed to insert booking cancelled event&quot;)
+                        c.JSON(http.StatusInternalServerError, ginext.H{&quot;error&quot;: &quot;failed to record cancellation&quot;})
+                        return
+                }
+
+                if err := h.notifier.NotifyUserBookingCanceled(c.Request.Context(), h.cfg, event.UserEmail, telegramID, bookingID); err != nil {
+                        h.logger.Error().Err(err).Msg(&quot;Failed to notify user about cancelled booking&quot;)
+                        c.JSON(http.StatusInternalServerError, ginext.H{&quot;error&quot;: &quot;failed to notify user&quot;})
+                        return
+                }
+        } else {
+                h.logger.Warn().Msg(&quot;Both user email and telegramID are empty, skipping notifications&quot;)
+        }
+}
+
+c.Status(http.StatusNoContent)</pre>
+
+<p>}</p>
+
+<p>// Показ списка событий в HTML func (h *Handler) ShowEventList(c *ginext.Context) {</p>
+
+<pre>events, err := h.EventHandler.ListEvents(c.Request.Context())
+if err != nil {
+        h.logger.Error().Err(err).Msg(&quot;[ShowEventList] failed to load events&quot;)
+        c.JSON(http.StatusInternalServerError, ginext.H{&quot;error&quot;: &quot;failed to load events&quot;})
+        return
+}
+for i := range events {
+        bookedCount, err := h.BookingHandler.CountBookedSeats(c.Request.Context(), events[i].ID)
+        if err != nil {
+                h.logger.Error().Err(err).Str(&quot;event_id&quot;, events[i].ID.String()).Msg(&quot;[ShowEventList] failed to count booked seats&quot;)
+                // Можно решить, стоит ли прерывать или продолжить
+        }
+        events[i].AvailableSeats = events[i].TotalSeats - bookedCount
+        if events[i].AvailableSeats &lt; 0 {
+                events[i].AvailableSeats = 0
+        }
+}
+c.HTML(http.StatusOK, &quot;eventList.html&quot;, ginext.H{&quot;Events&quot;: events})</pre>
+
+<p>}</p>
+
+<p>func (h *Handler) ShowBookingList(c *ginext.Context) {</p>
+
+<pre>eventIDStr := c.Param(&quot;id&quot;)
+eventID, err := uuid.Parse(eventIDStr)
+if err != nil {
+        h.logger.Error().Err(err).Msg(&quot;[ShowBookingList] invalid event id&quot;)
+        c.JSON(http.StatusBadRequest, ginext.H{&quot;error&quot;: &quot;invalid event id&quot;})
+        return
+}
+
+bookings, err := h.BookingHandler.ListBookings(c.Request.Context(), eventID)
+if err != nil {
+        h.logger.Error().Err(err).Msg(&quot;[ShowBookingList] failed to load bookings&quot;)
+        c.JSON(http.StatusInternalServerError, ginext.H{&quot;error&quot;: &quot;failed to load bookings&quot;})
+        return
+}
+
+type BookingWithUserName struct {
+        Booking  domain.Booking
+        UserName string
+}
+
+var bookingsWithUsers []BookingWithUserName
+for _, b := range bookings {
+        userName, err := h.EventHandler.GetUserNameByID(c.Request.Context(), *b.UserID)
+        if err != nil {
+                h.logger.Warn().Err(err).Str(&quot;user_id&quot;, b.UserID.String()).Msg(&quot;unknown user for booking&quot;)
+                userName = &quot;неизвестный пользователь&quot;
+        }
+        bookingsWithUsers = append(bookingsWithUsers, BookingWithUserName{
+                Booking:  b,
+                UserName: userName,
+        })
+}
+
+c.HTML(http.StatusOK, &quot;bookingList.html&quot;, ginext.H{&quot;Bookings&quot;: bookingsWithUsers, &quot;EventID&quot;: eventID})</pre>
+
+<p>}</p>
+
+<p>// Показ деталей события в HTML func (h *Handler) ShowEventDetail(c *ginext.Context) {</p>
+
+<pre>idStr := c.Param(&quot;id&quot;)
+id, err := uuid.Parse(idStr)
+if err != nil {
+        h.logger.Error().Err(err).Msg(&quot;[ShowEventDetail] invalid id&quot;)
+        c.JSON(http.StatusBadRequest, ginext.H{&quot;error&quot;: &quot;invalid id&quot;})
+        return
+}
+event, err := h.EventHandler.Get(c.Request.Context(), id)
+if err != nil {
+        h.logger.Error().Err(err).Msg(&quot;[ShowEventDetail] event not found&quot;)
+        c.JSON(http.StatusNotFound, ginext.H{&quot;error&quot;: &quot;event not found&quot;})
+        return
+}
+
+bookedCount, err := h.BookingHandler.CountBookedSeats(c.Request.Context(), event.ID)
+if err != nil {
+        h.logger.Error().Err(err).Str(&quot;event_id&quot;, event.ID.String()).Msg(&quot;[ShowEventDetail] failed to count booked seats&quot;)
+        // Не прерываем, продолжаем с AvailableSeats
+}
+event.AvailableSeats = event.TotalSeats - bookedCount
+if event.AvailableSeats &lt; 0 {
+        event.AvailableSeats = 0
+}
+
+c.HTML(http.StatusOK, &quot;eventBook.html&quot;, event)</pre>
+
+<p>}</p>
+
+<p>// Показ формы создания события в HTML func (h *Handler) ShowEvent(c *ginext.Context) {</p>
+
+<pre class="ruby"><span class="ruby-identifier">c</span>.<span class="ruby-constant">HTML</span>(<span class="ruby-identifier">http</span>.<span class="ruby-constant">StatusOK</span>, <span class="ruby-string">&quot;eventCreate.html&quot;</span>, <span class="ruby-keyword">nil</span>)
+</pre>
+
+<p>}</p>
+
+<p>// Показ формы профиля (отображение email) func (h *Handler) ShowProfile(c *ginext.Context) {</p>
+
+<pre>userInfo, exists := jwt.GetUserInfoFromContext(c.Request.Context())
+if !exists {
+        c.Redirect(http.StatusSeeOther, &quot;/login&quot;)
+        return
+}
+userID := userInfo.UserID
+
+email, err := h.EventHandler.GetEmailByUserID(c.Request.Context(), userID)
+if err != nil {
+        h.logger.Error().Err(err).Str(&quot;user_id&quot;, userID.String()).Msg(&quot;[ShowProfile] failed to get email&quot;)
+        email = &quot;&quot;
+}
+
+c.HTML(http.StatusOK, &quot;profile.html&quot;, ginext.H{
+        &quot;Email&quot;: email,
+})</pre>
+
+<p>}</p>
+
+<p>// Обновление email в профиле func (h *Handler) UpdateProfile(c *ginext.Context) {</p>
+
+<pre>userInfo, exists := jwt.GetUserInfoFromContext(c.Request.Context())
+if !exists {
+        c.JSON(http.StatusUnauthorized, ginext.H{&quot;error&quot;: &quot;unauthorized&quot;})
+        return
+}
+userID := userInfo.UserID
+
+email := c.PostForm(&quot;email&quot;)
+if email == &quot;&quot; {
+        c.HTML(http.StatusBadRequest, &quot;profile.html&quot;, ginext.H{
+                &quot;Error&quot;: &quot;Email не может быть пустым&quot;,
+                &quot;Email&quot;: email,
+        })
+        return
+}
+
+err := h.EventHandler.UpdateUserEmail(c.Request.Context(), userID, email)
+if err != nil {
+        h.logger.Error().Err(err).Str(&quot;user_id&quot;, userID.String()).Msg(&quot;[UpdateProfile] failed to update email&quot;)
+        c.HTML(http.StatusInternalServerError, &quot;profile.html&quot;, ginext.H{
+                &quot;Error&quot;: &quot;Не удалось сохранить email&quot;,
+                &quot;Email&quot;: email,
+        })
+        return
+}
+
+h.logger.Info().Str(&quot;user_id&quot;, userID.String()).Msg(&quot;[UpdateProfile] email updated successfully&quot;)
+
+c.HTML(http.StatusOK, &quot;profile.html&quot;, ginext.H{
+        &quot;Message&quot;: &quot;Email успешно сохранен&quot;,
+        &quot;Email&quot;:   email,
+})</pre>
+
+<p>}</p>
+
+<p>func (h *Handler) ShowBookingForm(c *ginext.Context) {</p>
+
+<pre>idStr := c.Param(&quot;id&quot;)
+id, err := uuid.Parse(idStr)
+if err != nil {
+        h.logger.Error().Err(err).Str(&quot;event_id&quot;, idStr).Msg(&quot;[ShowBookingForm] invalid event id&quot;)
+        c.JSON(http.StatusBadRequest, ginext.H{&quot;error&quot;: &quot;invalid event id&quot;})
+        return
+}
+
+event, err := h.EventHandler.Get(c.Request.Context(), id)
+if err != nil {
+        h.logger.Error().Err(err).Str(&quot;event_id&quot;, idStr).Msg(&quot;[ShowBookingForm] event not found&quot;)
+        c.JSON(http.StatusNotFound, ginext.H{&quot;error&quot;: &quot;event not found&quot;})
+        return
+}
+
+c.HTML(http.StatusOK, &quot;bookingForm.html&quot;, ginext.H{&quot;Event&quot;: event})</pre>
+
+<p>}</p>
+
+</main>
+
+
+
+<footer id="validator-badges" role="contentinfo">
+  <p><a href="https://validator.w3.org/check/referer">Validate</a>
+  <p>Generated by <a href="https://ruby.github.io/rdoc/">RDoc</a> 6.1.2.1.
+  <p>Based on <a href="http://deveiate.org/projects/Darkfish-RDoc/">Darkfish</a> by <a href="http://deveiate.org">Michael Granger</a>.
+</footer>
+

@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+<meta charset="UTF-8">
+
+<title>eventCreate.html - RDoc Documentation</title>
+
+<script type="text/javascript">
+  var rdoc_rel_prefix = "../";
+  var index_rel_prefix = "../";
+</script>
+
+<script src="../js/navigation.js" defer></script>
+<script src="../js/search.js" defer></script>
+<script src="../js/search_index.js" defer></script>
+<script src="../js/searcher.js" defer></script>
+<script src="../js/darkfish.js" defer></script>
+
+<link href="../css/fonts.css" rel="stylesheet">
+<link href="../css/rdoc.css" rel="stylesheet">
+
+
+
+
+<body id="top" role="document" class="file">
+<nav role="navigation">
+  <div id="project-navigation">
+    <div id="home-section" role="region" title="Quick navigation" class="nav-section">
+  <h2>
+    <a href="../index.html" rel="home">Home</a>
+  </h2>
+
+  <div id="table-of-contents-navigation">
+    <a href="../table_of_contents.html#pages">Pages</a>
+    <a href="../table_of_contents.html#classes">Classes</a>
+    <a href="../table_of_contents.html#methods">Methods</a>
+  </div>
+</div>
+
+    <div id="search-section" role="search" class="project-section initially-hidden">
+  <form action="#" method="get" accept-charset="utf-8">
+    <div id="search-field-wrapper">
+      <input id="search-field" role="combobox" aria-label="Search"
+             aria-autocomplete="list" aria-controls="search-results"
+             type="text" name="search" placeholder="Search" spellcheck="false"
+             title="Type to search, Up and Down to navigate, Enter to load">
+    </div>
+
+    <ul id="search-results" aria-label="Search Results"
+        aria-busy="false" aria-expanded="false"
+        aria-atomic="false" class="initially-hidden"></ul>
+  </form>
+</div>
+
+  </div>
+
+  
+
+  <div id="project-metadata">
+    <div id="fileindex-section" class="nav-section">
+  <h3>Pages</h3>
+
+  <ul class="link-list">
+  
+    <li><a href="../Dockerfile.html">Dockerfile</a>
+  
+    <li><a href="../Makefile.html">Makefile</a>
+  
+    <li><a href="../README_md.html">README</a>
+  
+    <li><a href="../cmd/main_go.html">main.go</a>
+  
+    <li><a href="../docker-compose_yaml.html">docker-compose.yaml</a>
+  
+    <li><a href="../go_mod.html">go.mod</a>
+  
+    <li><a href="../go_sum.html">go.sum</a>
+  
+    <li><a href="../internal/components/init_go.html">init.go</a>
+  
+    <li><a href="../internal/config/config_go.html">config.go</a>
+  
+    <li><a href="../internal/domain/channel_go.html">channel.go</a>
+  
+    <li><a href="../internal/domain/errors_go.html">errors.go</a>
+  
+    <li><a href="../internal/domain/event_go.html">event.go</a>
+  
+    <li><a href="../internal/domain/notification_go.html">notification.go</a>
+  
+    <li><a href="../internal/domain/status_go.html">status.go</a>
+  
+    <li><a href="../internal/domain/user_go.html">user.go</a>
+  
+    <li><a href="../internal/migrations/000001_create_notifications_table_down_sql.html">000001_create_notifications_table.down.sql</a>
+  
+    <li><a href="../internal/migrations/000001_create_notifications_table_up_sql.html">000001_create_notifications_table.up.sql</a>
+  
+    <li><a href="../internal/ports/rest/auth/handlers_go.html">handlers.go</a>
+  
+    <li><a href="../internal/ports/rest/auth/handlers_test_go.html">handlers_test.go</a>
+  
+    <li><a href="../internal/ports/rest/auth/mocks/mock_go.html">mock.go</a>
+  
+    <li><a href="../internal/ports/rest/auth/presenters_go.html">presenters.go</a>
+  
+    <li><a href="../internal/ports/rest/eventBroker/handlers_go.html">handlers.go</a>
+  
+    <li><a href="../internal/ports/rest/eventBroker/handlers_test_go.html">handlers_test.go</a>
+  
+    <li><a href="../internal/ports/rest/eventBroker/mocks/mock_go.html">mock.go</a>
+  
+    <li><a href="../internal/ports/rest/eventBroker/presenters_go.html">presenters.go</a>
+  
+    <li><a href="../internal/ports/rest/renderer/render_go.html">render.go</a>
+  
+    <li><a href="../internal/ports/router_go.html">router.go</a>
+  
+    <li><a href="../internal/service/auth/auth_go.html">auth.go</a>
+  
+    <li><a href="../internal/service/auth/auth_test_go.html">auth_test.go</a>
+  
+    <li><a href="../internal/service/auth/mocks/mock_go.html">mock.go</a>
+  
+    <li><a href="../internal/service/events/events_go.html">events.go</a>
+  
+    <li><a href="../internal/service/events/events_test_go.html">events_test.go</a>
+  
+    <li><a href="../internal/service/events/mocks/mock_go.html">mock.go</a>
+  
+    <li><a href="../internal/service/notificationService/email_ch_go.html">email_ch.go</a>
+  
+    <li><a href="../internal/service/notificationService/mocks/mock_notification_channel_go.html">mock_notification_channel.go</a>
+  
+    <li><a href="../internal/service/notificationService/notification_go.html">notification.go</a>
+  
+    <li><a href="../internal/service/notificationService/telegramm_ch_go.html">telegramm_ch.go</a>
+  
+    <li><a href="../internal/service/render/render_go.html">render.go</a>
+  
+    <li><a href="../internal/storage/eventBroker_go.html">eventBroker.go</a>
+  
+    <li><a href="../internal/storage/init_go.html">init.go</a>
+  
+    <li><a href="../internal/storage/tokens_go.html">tokens.go</a>
+  
+    <li><a href="../internal/storage/user_go.html">user.go</a>
+  
+    <li><a href="../pkg/e/e_go.html">e.go</a>
+  
+    <li><a href="../pkg/hash/password_go.html">password.go</a>
+  
+    <li><a href="../pkg/jwt/manager_go.html">manager.go</a>
+  
+    <li><a href="../pkg/jwt/middleware_go.html">middleware.go</a>
+  
+    <li><a href="../templates/bookingForm_html.html">bookingForm.html</a>
+  
+    <li><a href="../templates/bookingList_html.html">bookingList.html</a>
+  
+    <li><a href="../templates/eventBook_html.html">eventBook.html</a>
+  
+    <li><a href="../templates/eventCreate_html.html">eventCreate.html</a>
+  
+    <li><a href="../templates/eventList_html.html">eventList.html</a>
+  
+    <li><a href="../templates/login_html.html">login.html</a>
+  
+    <li><a href="../templates/profile_html.html">profile.html</a>
+  
+    <li><a href="../templates/register_html.html">register.html</a>
+  
+  </ul>
+</div>
+
+  </div>
+</nav>
+
+<main role="main" aria-label="Page templates/eventCreate.html">
+
+<p>&lt;!DOCTYPE html&gt; &lt;html lang=“ru”&gt; &lt;head&gt; &lt;meta charset=“UTF-8” /&gt; &lt;meta name=“viewport” content=“width=device-width, initial-scale=1” /&gt; &lt;title&gt;Создать мероприятие&lt;/title&gt; &lt;style&gt;</p>
+
+<pre>body {
+  font-family: &quot;Segoe UI&quot;, Tahoma, Geneva, Verdana, sans-serif;
+  background: #f1f3f5;
+  margin: 0;
+  padding: 30px 20px;
+  display: flex;
+  justify-content: center;
+}
+.container {
+  background: white;
+  padding: 30px 40px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  max-width: 420px;
+  width: 100%;
+}
+h1 {
+  font-weight: 700;
+  font-size: 1.8em;
+  margin-bottom: 28px;
+  text-align: center;
+  color: #212529;
+}
+label {
+  display: block;
+  font-weight: 600;
+  margin-top: 18px;
+  margin-bottom: 6px;
+  color: #495057;
+}
+input[type=&quot;text&quot;],
+input[type=&quot;datetime-local&quot;],
+input[type=&quot;number&quot;],
+input[type=&quot;email&quot;] {
+  width: 100%;
+  padding: 12px 15px;
+  border-radius: 8px;
+  border: 2px solid #ced4da;
+  font-size: 1em;
+  transition: border-color 0.3s ease;
+}
+input[type=&quot;text&quot;]:focus,
+input[type=&quot;datetime-local&quot;]:focus,
+input[type=&quot;number&quot;]:focus,
+input[type=&quot;email&quot;]:focus {
+  border-color: #3b82f6;
+  outline: none;
+}
+button {
+  margin-top: 30px;
+  width: 100%;
+  padding: 14px;
+  background-color: #3b82f6;
+  border: none;
+  border-radius: 10px;
+  color: white;
+  font-weight: 700;
+  font-size: 1.1em;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+button:hover {
+  background-color: #1e40af;
+}
+.links {
+  margin-top: 25px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.9em;
+}
+.links a {
+  color: #3b82f6;
+  text-decoration: none;
+  font-weight: 600;
+}
+.links a:hover {
+  text-decoration: underline;
+}</pre>
+
+<p>&lt;/style&gt; &lt;/head&gt; &lt;body&gt;</p>
+
+<pre>&lt;div class=&quot;container&quot;&gt;
+  &lt;h1&gt;Создать мероприятие&lt;/h1&gt;
+  &lt;form method=&quot;POST&quot; action=&quot;/api/events&quot;&gt;
+    &lt;label for=&quot;name&quot;&gt;Название&lt;/label&gt;
+    &lt;input type=&quot;text&quot; id=&quot;name&quot; name=&quot;name&quot; value=&quot;{{.Name}}&quot; required /&gt;
+
+    &lt;label for=&quot;date&quot;&gt;Дата и время&lt;/label&gt;
+    &lt;input type=&quot;datetime-local&quot; id=&quot;date&quot; name=&quot;date&quot; value=&quot;{{.Date}}&quot; required /&gt;
+
+    &lt;label for=&quot;total_seats&quot;&gt;Количество мест&lt;/label&gt;
+    &lt;input type=&quot;number&quot; id=&quot;total_seats&quot; name=&quot;total_seats&quot; min=&quot;1&quot; value=&quot;{{.TotalSeats}}&quot; required /&gt;
+
+    &lt;label for=&quot;booking_ttl_minutes&quot;&gt;Время жизни брони (минуты)&lt;/label&gt;
+    &lt;input type=&quot;number&quot; id=&quot;booking_ttl_minutes&quot; name=&quot;booking_ttl_minutes&quot; min=&quot;1&quot; value=&quot;{{.BookingTTLMinutes}}&quot; required /&gt;
+
+    &lt;label for=&quot;email&quot;&gt;Email организатора&lt;/label&gt;
+    &lt;input type=&quot;email&quot; id=&quot;email&quot; name=&quot;email&quot; value=&quot;{{.Email}}&quot; required /&gt;
+
+    &lt;button type=&quot;submit&quot;&gt;Создать&lt;/button&gt;
+  &lt;/form&gt;
+
+  &lt;div class=&quot;links&quot;&gt;
+    &lt;a href=&quot;/events&quot;&gt;Все мероприятия&lt;/a&gt;
+    &lt;a href=&quot;/profile&quot;&gt;Профиль&lt;/a&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</pre>
+
+<p>&lt;/body&gt; &lt;/html&gt;</p>
+
+</main>
+
+
+
+<footer id="validator-badges" role="contentinfo">
+  <p><a href="https://validator.w3.org/check/referer">Validate</a>
+  <p>Generated by <a href="https://ruby.github.io/rdoc/">RDoc</a> 6.1.2.1.
+  <p>Based on <a href="http://deveiate.org/projects/Darkfish-RDoc/">Darkfish</a> by <a href="http://deveiate.org">Michael Granger</a>.
+</footer>
+

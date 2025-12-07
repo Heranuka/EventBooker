@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+<meta charset="UTF-8">
+
+<title>events.go - RDoc Documentation</title>
+
+<script type="text/javascript">
+  var rdoc_rel_prefix = "../../../";
+  var index_rel_prefix = "../../../";
+</script>
+
+<script src="../../../js/navigation.js" defer></script>
+<script src="../../../js/search.js" defer></script>
+<script src="../../../js/search_index.js" defer></script>
+<script src="../../../js/searcher.js" defer></script>
+<script src="../../../js/darkfish.js" defer></script>
+
+<link href="../../../css/fonts.css" rel="stylesheet">
+<link href="../../../css/rdoc.css" rel="stylesheet">
+
+
+
+
+<body id="top" role="document" class="file">
+<nav role="navigation">
+  <div id="project-navigation">
+    <div id="home-section" role="region" title="Quick navigation" class="nav-section">
+  <h2>
+    <a href="../../../index.html" rel="home">Home</a>
+  </h2>
+
+  <div id="table-of-contents-navigation">
+    <a href="../../../table_of_contents.html#pages">Pages</a>
+    <a href="../../../table_of_contents.html#classes">Classes</a>
+    <a href="../../../table_of_contents.html#methods">Methods</a>
+  </div>
+</div>
+
+    <div id="search-section" role="search" class="project-section initially-hidden">
+  <form action="#" method="get" accept-charset="utf-8">
+    <div id="search-field-wrapper">
+      <input id="search-field" role="combobox" aria-label="Search"
+             aria-autocomplete="list" aria-controls="search-results"
+             type="text" name="search" placeholder="Search" spellcheck="false"
+             title="Type to search, Up and Down to navigate, Enter to load">
+    </div>
+
+    <ul id="search-results" aria-label="Search Results"
+        aria-busy="false" aria-expanded="false"
+        aria-atomic="false" class="initially-hidden"></ul>
+  </form>
+</div>
+
+  </div>
+
+  
+
+  <div id="project-metadata">
+    <div id="fileindex-section" class="nav-section">
+  <h3>Pages</h3>
+
+  <ul class="link-list">
+  
+    <li><a href="../../../Dockerfile.html">Dockerfile</a>
+  
+    <li><a href="../../../Makefile.html">Makefile</a>
+  
+    <li><a href="../../../README_md.html">README</a>
+  
+    <li><a href="../../../cmd/main_go.html">main.go</a>
+  
+    <li><a href="../../../docker-compose_yaml.html">docker-compose.yaml</a>
+  
+    <li><a href="../../../go_mod.html">go.mod</a>
+  
+    <li><a href="../../../go_sum.html">go.sum</a>
+  
+    <li><a href="../../../internal/components/init_go.html">init.go</a>
+  
+    <li><a href="../../../internal/config/config_go.html">config.go</a>
+  
+    <li><a href="../../../internal/domain/channel_go.html">channel.go</a>
+  
+    <li><a href="../../../internal/domain/errors_go.html">errors.go</a>
+  
+    <li><a href="../../../internal/domain/event_go.html">event.go</a>
+  
+    <li><a href="../../../internal/domain/notification_go.html">notification.go</a>
+  
+    <li><a href="../../../internal/domain/status_go.html">status.go</a>
+  
+    <li><a href="../../../internal/domain/user_go.html">user.go</a>
+  
+    <li><a href="../../../internal/migrations/000001_create_notifications_table_down_sql.html">000001_create_notifications_table.down.sql</a>
+  
+    <li><a href="../../../internal/migrations/000001_create_notifications_table_up_sql.html">000001_create_notifications_table.up.sql</a>
+  
+    <li><a href="../../../internal/ports/rest/auth/handlers_go.html">handlers.go</a>
+  
+    <li><a href="../../../internal/ports/rest/auth/handlers_test_go.html">handlers_test.go</a>
+  
+    <li><a href="../../../internal/ports/rest/auth/mocks/mock_go.html">mock.go</a>
+  
+    <li><a href="../../../internal/ports/rest/auth/presenters_go.html">presenters.go</a>
+  
+    <li><a href="../../../internal/ports/rest/eventBroker/handlers_go.html">handlers.go</a>
+  
+    <li><a href="../../../internal/ports/rest/eventBroker/handlers_test_go.html">handlers_test.go</a>
+  
+    <li><a href="../../../internal/ports/rest/eventBroker/mocks/mock_go.html">mock.go</a>
+  
+    <li><a href="../../../internal/ports/rest/eventBroker/presenters_go.html">presenters.go</a>
+  
+    <li><a href="../../../internal/ports/rest/renderer/render_go.html">render.go</a>
+  
+    <li><a href="../../../internal/ports/router_go.html">router.go</a>
+  
+    <li><a href="../../../internal/service/auth/auth_go.html">auth.go</a>
+  
+    <li><a href="../../../internal/service/auth/auth_test_go.html">auth_test.go</a>
+  
+    <li><a href="../../../internal/service/auth/mocks/mock_go.html">mock.go</a>
+  
+    <li><a href="../../../internal/service/events/events_go.html">events.go</a>
+  
+    <li><a href="../../../internal/service/events/events_test_go.html">events_test.go</a>
+  
+    <li><a href="../../../internal/service/events/mocks/mock_go.html">mock.go</a>
+  
+    <li><a href="../../../internal/service/notificationService/email_ch_go.html">email_ch.go</a>
+  
+    <li><a href="../../../internal/service/notificationService/mocks/mock_notification_channel_go.html">mock_notification_channel.go</a>
+  
+    <li><a href="../../../internal/service/notificationService/notification_go.html">notification.go</a>
+  
+    <li><a href="../../../internal/service/notificationService/telegramm_ch_go.html">telegramm_ch.go</a>
+  
+    <li><a href="../../../internal/service/render/render_go.html">render.go</a>
+  
+    <li><a href="../../../internal/storage/eventBroker_go.html">eventBroker.go</a>
+  
+    <li><a href="../../../internal/storage/init_go.html">init.go</a>
+  
+    <li><a href="../../../internal/storage/tokens_go.html">tokens.go</a>
+  
+    <li><a href="../../../internal/storage/user_go.html">user.go</a>
+  
+    <li><a href="../../../pkg/e/e_go.html">e.go</a>
+  
+    <li><a href="../../../pkg/hash/password_go.html">password.go</a>
+  
+    <li><a href="../../../pkg/jwt/manager_go.html">manager.go</a>
+  
+    <li><a href="../../../pkg/jwt/middleware_go.html">middleware.go</a>
+  
+    <li><a href="../../../templates/bookingForm_html.html">bookingForm.html</a>
+  
+    <li><a href="../../../templates/bookingList_html.html">bookingList.html</a>
+  
+    <li><a href="../../../templates/eventBook_html.html">eventBook.html</a>
+  
+    <li><a href="../../../templates/eventCreate_html.html">eventCreate.html</a>
+  
+    <li><a href="../../../templates/eventList_html.html">eventList.html</a>
+  
+    <li><a href="../../../templates/login_html.html">login.html</a>
+  
+    <li><a href="../../../templates/profile_html.html">profile.html</a>
+  
+    <li><a href="../../../templates/register_html.html">register.html</a>
+  
+  </ul>
+</div>
+
+  </div>
+</nav>
+
+<main role="main" aria-label="Page internal/service/events/events.go">
+
+<p>package events</p>
+
+<p>import (</p>
+
+<pre class="ruby"><span class="ruby-string">&quot;context&quot;</span>
+<span class="ruby-string">&quot;eventBooker/internal/config&quot;</span>
+<span class="ruby-string">&quot;eventBooker/internal/domain&quot;</span>
+<span class="ruby-string">&quot;eventBooker/internal/service/notificationService&quot;</span>
+<span class="ruby-string">&quot;fmt&quot;</span>
+
+<span class="ruby-string">&quot;github.com/google/uuid&quot;</span>
+</pre>
+
+<p>)</p>
+
+<p>//go:generate mockgen -source=events.go -destination=mocks/mock.go type EventService interface {</p>
+
+<pre>Create(ctx context.Context, event *domain.Event) (uuid.UUID, error)
+Get(ctx context.Context, id uuid.UUID) (*domain.Event, error)
+ListEvents(ctx context.Context) ([]domain.Event, error)
+GetUserNameByID(ctx context.Context, userID uuid.UUID) (string, error)
+GetEmailByUserID(ctx context.Context, userID uuid.UUID) (string, error)
+UpdateUserEmail(ctx context.Context, userID uuid.UUID, email string) error</pre>
+
+<p>}</p>
+
+<p>type BookingService interface {</p>
+
+<pre>BookSeat(ctx context.Context, eventID uuid.UUID, userID uuid.UUID, seatID *int) (uuid.UUID, error)
+Confirm(ctx context.Context, bookingID uuid.UUID, userID uuid.UUID) error
+Cancel(ctx context.Context, bookingID uuid.UUID, userID uuid.UUID) error
+ListBookings(ctx context.Context, eventID uuid.UUID) ([]domain.Booking, error)
+StartExpiredBookingCleanerCron(ctx context.Context, schedule string) error
+CountBookedSeats(ctx context.Context, eventID uuid.UUID) (int, error)
+InsertBookingCancelledEvent(ctx context.Context, event *domain.BookingCancelledEvent) error
+GetContactByBookingID(ctx context.Context, bookingID uuid.UUID) (userEmail string, telegramChatID string, err error)</pre>
+
+<p>}</p>
+
+<p>type Notifier interface {</p>
+
+<pre>NotifyUserBookingCanceled(ctx context.Context, cfg *config.Config, userEmail, userTelegramID string, bookingID uuid.UUID) error</pre>
+
+<p>} type Service struct {</p>
+
+<pre class="ruby"><span class="ruby-identifier">eventService</span>   <span class="ruby-constant">EventService</span>
+<span class="ruby-identifier">bookingService</span> <span class="ruby-constant">BookingService</span>
+<span class="ruby-identifier">notifier</span>       <span class="ruby-constant">Notifier</span>
+</pre>
+
+<p>}</p>
+
+<p>func NewService(eventService EventService, bookingService BookingService, notifier Notifier) *Service {</p>
+
+<pre>return &amp;Service{
+        eventService:   eventService,
+        bookingService: bookingService,
+        notifier:       notifier,
+}</pre>
+
+<p>}</p>
+
+<p>func (s *Service) GetUserNameByID(ctx context.Context, userID uuid.UUID) (string, error) {</p>
+
+<pre class="ruby"><span class="ruby-keyword">return</span> <span class="ruby-identifier">s</span>.<span class="ruby-identifier">eventService</span>.<span class="ruby-constant">GetUserNameByID</span>(<span class="ruby-identifier">ctx</span>, <span class="ruby-identifier">userID</span>)
+</pre>
+
+<p>} func (s *Service) Create(ctx context.Context, event *domain.Event) (uuid.UUID, error) {</p>
+
+<pre class="ruby"><span class="ruby-keyword">return</span> <span class="ruby-identifier">s</span>.<span class="ruby-identifier">eventService</span>.<span class="ruby-constant">Create</span>(<span class="ruby-identifier">ctx</span>, <span class="ruby-identifier">event</span>)
+</pre>
+
+<p>}</p>
+
+<p>func (s *Service) Cancel(ctx context.Context, bookingID uuid.UUID, userID uuid.UUID) error {</p>
+
+<pre class="ruby"><span class="ruby-keyword">return</span> <span class="ruby-identifier">s</span>.<span class="ruby-identifier">bookingService</span>.<span class="ruby-constant">Cancel</span>(<span class="ruby-identifier">ctx</span>, <span class="ruby-identifier">bookingID</span>, <span class="ruby-identifier">userID</span>)
+</pre>
+
+<p>}</p>
+
+<p>func (s *Service) Get(ctx context.Context, id uuid.UUID) (*domain.Event, error) {</p>
+
+<pre class="ruby"><span class="ruby-keyword">return</span> <span class="ruby-identifier">s</span>.<span class="ruby-identifier">eventService</span>.<span class="ruby-constant">Get</span>(<span class="ruby-identifier">ctx</span>, <span class="ruby-identifier">id</span>)
+</pre>
+
+<p>}</p>
+
+<p>func (s *Service) BookSeat(ctx context.Context, eventID uuid.UUID, userID uuid.UUID, seatID *int) (uuid.UUID, error) {</p>
+
+<pre class="ruby"><span class="ruby-keyword">return</span> <span class="ruby-identifier">s</span>.<span class="ruby-identifier">bookingService</span>.<span class="ruby-constant">BookSeat</span>(<span class="ruby-identifier">ctx</span>, <span class="ruby-identifier">eventID</span>, <span class="ruby-identifier">userID</span>, <span class="ruby-identifier">seatID</span>)
+</pre>
+
+<p>} func (s *Service) Confirm(ctx context.Context, bookingID uuid.UUID, userID uuid.UUID) error {</p>
+
+<pre class="ruby"><span class="ruby-keyword">return</span> <span class="ruby-identifier">s</span>.<span class="ruby-identifier">bookingService</span>.<span class="ruby-constant">Confirm</span>(<span class="ruby-identifier">ctx</span>, <span class="ruby-identifier">bookingID</span>, <span class="ruby-identifier">userID</span>)
+</pre>
+
+<p>}</p>
+
+<p>func (s *Service) ListBookings(ctx context.Context, eventID uuid.UUID) ([]domain.Booking, error) {</p>
+
+<pre class="ruby"><span class="ruby-keyword">return</span> <span class="ruby-identifier">s</span>.<span class="ruby-identifier">bookingService</span>.<span class="ruby-constant">ListBookings</span>(<span class="ruby-identifier">ctx</span>, <span class="ruby-identifier">eventID</span>)
+</pre>
+
+<p>}</p>
+
+<p>func (s *Service) StartExpiredBookingCleanerCron(ctx context.Context, schedule string) error {</p>
+
+<pre class="ruby"><span class="ruby-keyword">return</span> <span class="ruby-identifier">s</span>.<span class="ruby-identifier">bookingService</span>.<span class="ruby-constant">StartExpiredBookingCleanerCron</span>(<span class="ruby-identifier">ctx</span>, <span class="ruby-identifier">schedule</span>)
+</pre>
+
+<p>}</p>
+
+<p>func (s *Service) ListEvents(ctx context.Context) ([]domain.Event, error) {</p>
+
+<pre class="ruby"><span class="ruby-keyword">return</span> <span class="ruby-identifier">s</span>.<span class="ruby-identifier">eventService</span>.<span class="ruby-constant">ListEvents</span>(<span class="ruby-identifier">ctx</span>)
+</pre>
+
+<p>}</p>
+
+<p>func (s *Service) CountBookedSeats(ctx context.Context, eventID uuid.UUID) (int, error) {</p>
+
+<pre class="ruby"><span class="ruby-keyword">return</span> <span class="ruby-identifier">s</span>.<span class="ruby-identifier">bookingService</span>.<span class="ruby-constant">CountBookedSeats</span>(<span class="ruby-identifier">ctx</span>, <span class="ruby-identifier">eventID</span>)
+</pre>
+
+<p>}</p>
+
+<p>func (s *Service) InsertBookingCancelledEvent(ctx context.Context, event *domain.BookingCancelledEvent) error {</p>
+
+<pre class="ruby"><span class="ruby-keyword">return</span> <span class="ruby-identifier">s</span>.<span class="ruby-identifier">bookingService</span>.<span class="ruby-constant">InsertBookingCancelledEvent</span>(<span class="ruby-identifier">ctx</span>, <span class="ruby-identifier">event</span>)
+</pre>
+
+<p>}</p>
+
+<p>func (s *Service) GetContactByBookingID(ctx context.Context, bookingID uuid.UUID) (userEmail string, telegramChatID string, err error) {</p>
+
+<pre class="ruby"><span class="ruby-keyword">return</span> <span class="ruby-identifier">s</span>.<span class="ruby-identifier">bookingService</span>.<span class="ruby-constant">GetContactByBookingID</span>(<span class="ruby-identifier">ctx</span>, <span class="ruby-identifier">bookingID</span>)
+</pre>
+
+<p>}</p>
+
+<p>func (s *Service) GetEmailByUserID(ctx context.Context, userID uuid.UUID) (string, error) {</p>
+
+<pre class="ruby"><span class="ruby-keyword">return</span> <span class="ruby-identifier">s</span>.<span class="ruby-identifier">eventService</span>.<span class="ruby-constant">GetEmailByUserID</span>(<span class="ruby-identifier">ctx</span>, <span class="ruby-identifier">userID</span>)
+</pre>
+
+<p>} func (s *Service) UpdateUserEmail(ctx context.Context, userID uuid.UUID, email string) error {</p>
+
+<pre class="ruby"><span class="ruby-keyword">return</span> <span class="ruby-identifier">s</span>.<span class="ruby-identifier">eventService</span>.<span class="ruby-constant">UpdateUserEmail</span>(<span class="ruby-identifier">ctx</span>, <span class="ruby-identifier">userID</span>, <span class="ruby-identifier">email</span>)
+</pre>
+
+<p>}</p>
+
+<p>func (s *Service) NotifyUserBookingCanceled(ctx context.Context, cfg *config.Config, userEmail, userTelegramID string, bookingID uuid.UUID) error {</p>
+
+<pre>emailSender := notificationService.NewEmailChannel(
+        cfg.EmailSmpt.SmptPort,
+        cfg.EmailSmpt.SmptServer,
+        cfg.EmailSmpt.SmptEmail,
+        cfg.EmailSmpt.SmptPassword,
+)
+
+telegramBot, err := notificationService.NewTelegramChannel(cfg.TelegBot.Key)
+if err != nil {
+        fmt.Printf(&quot;NotifyUserBookingCanceled: Failed to init Telegram channel: %v\n&quot;, err)
+        return fmt.Errorf(&quot;failed to init telegram channel: %w&quot;, err)
+}
+
+err1 := emailSender.Send(ctx, userEmail, fmt.Sprintf(&quot;Ваше бронирование %s было отменено&quot;, bookingID))
+
+var err2 error = nil
+if userTelegramID != &quot;&quot; {
+        err2 = telegramBot.Send(ctx, userTelegramID, fmt.Sprintf(&quot;Ваше бронирование %s было отменено&quot;, bookingID))
+        if err2 != nil {
+                fmt.Printf(&quot;NotifyUserBookingCanceled: Error sending Telegram message: %v\n&quot;, err2)
+        } else {
+                fmt.Printf(&quot;NotifyUserBookingCanceled: Telegram message sent successfully\n&quot;)
+        }
+} else {
+        fmt.Println(&quot;NotifyUserBookingCanceled: Telegram chat ID пуст, пропускаем отправку сообщения&quot;)
+}
+
+if err1 != nil || err2 != nil {
+        return fmt.Errorf(&quot;errors sending notifications: email: %v, telegram: %v&quot;, err1, err2)
+}
+
+return nil</pre>
+
+<p>}</p>
+
+</main>
+
+
+
+<footer id="validator-badges" role="contentinfo">
+  <p><a href="https://validator.w3.org/check/referer">Validate</a>
+  <p>Generated by <a href="https://ruby.github.io/rdoc/">RDoc</a> 6.1.2.1.
+  <p>Based on <a href="http://deveiate.org/projects/Darkfish-RDoc/">Darkfish</a> by <a href="http://deveiate.org">Michael Granger</a>.
+</footer>
+

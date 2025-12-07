@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+<meta charset="UTF-8">
+
+<title>handlers.go - RDoc Documentation</title>
+
+<script type="text/javascript">
+  var rdoc_rel_prefix = "../../../../";
+  var index_rel_prefix = "../../../../";
+</script>
+
+<script src="../../../../js/navigation.js" defer></script>
+<script src="../../../../js/search.js" defer></script>
+<script src="../../../../js/search_index.js" defer></script>
+<script src="../../../../js/searcher.js" defer></script>
+<script src="../../../../js/darkfish.js" defer></script>
+
+<link href="../../../../css/fonts.css" rel="stylesheet">
+<link href="../../../../css/rdoc.css" rel="stylesheet">
+
+
+
+
+<body id="top" role="document" class="file">
+<nav role="navigation">
+  <div id="project-navigation">
+    <div id="home-section" role="region" title="Quick navigation" class="nav-section">
+  <h2>
+    <a href="../../../../index.html" rel="home">Home</a>
+  </h2>
+
+  <div id="table-of-contents-navigation">
+    <a href="../../../../table_of_contents.html#pages">Pages</a>
+    <a href="../../../../table_of_contents.html#classes">Classes</a>
+    <a href="../../../../table_of_contents.html#methods">Methods</a>
+  </div>
+</div>
+
+    <div id="search-section" role="search" class="project-section initially-hidden">
+  <form action="#" method="get" accept-charset="utf-8">
+    <div id="search-field-wrapper">
+      <input id="search-field" role="combobox" aria-label="Search"
+             aria-autocomplete="list" aria-controls="search-results"
+             type="text" name="search" placeholder="Search" spellcheck="false"
+             title="Type to search, Up and Down to navigate, Enter to load">
+    </div>
+
+    <ul id="search-results" aria-label="Search Results"
+        aria-busy="false" aria-expanded="false"
+        aria-atomic="false" class="initially-hidden"></ul>
+  </form>
+</div>
+
+  </div>
+
+  
+
+  <div id="project-metadata">
+    <div id="fileindex-section" class="nav-section">
+  <h3>Pages</h3>
+
+  <ul class="link-list">
+  
+    <li><a href="../../../../Dockerfile.html">Dockerfile</a>
+  
+    <li><a href="../../../../Makefile.html">Makefile</a>
+  
+    <li><a href="../../../../README_md.html">README</a>
+  
+    <li><a href="../../../../cmd/main_go.html">main.go</a>
+  
+    <li><a href="../../../../docker-compose_yaml.html">docker-compose.yaml</a>
+  
+    <li><a href="../../../../go_mod.html">go.mod</a>
+  
+    <li><a href="../../../../go_sum.html">go.sum</a>
+  
+    <li><a href="../../../../internal/components/init_go.html">init.go</a>
+  
+    <li><a href="../../../../internal/config/config_go.html">config.go</a>
+  
+    <li><a href="../../../../internal/domain/channel_go.html">channel.go</a>
+  
+    <li><a href="../../../../internal/domain/errors_go.html">errors.go</a>
+  
+    <li><a href="../../../../internal/domain/event_go.html">event.go</a>
+  
+    <li><a href="../../../../internal/domain/notification_go.html">notification.go</a>
+  
+    <li><a href="../../../../internal/domain/status_go.html">status.go</a>
+  
+    <li><a href="../../../../internal/domain/user_go.html">user.go</a>
+  
+    <li><a href="../../../../internal/migrations/000001_create_notifications_table_down_sql.html">000001_create_notifications_table.down.sql</a>
+  
+    <li><a href="../../../../internal/migrations/000001_create_notifications_table_up_sql.html">000001_create_notifications_table.up.sql</a>
+  
+    <li><a href="../../../../internal/ports/rest/auth/handlers_go.html">handlers.go</a>
+  
+    <li><a href="../../../../internal/ports/rest/auth/handlers_test_go.html">handlers_test.go</a>
+  
+    <li><a href="../../../../internal/ports/rest/auth/mocks/mock_go.html">mock.go</a>
+  
+    <li><a href="../../../../internal/ports/rest/auth/presenters_go.html">presenters.go</a>
+  
+    <li><a href="../../../../internal/ports/rest/eventBroker/handlers_go.html">handlers.go</a>
+  
+    <li><a href="../../../../internal/ports/rest/eventBroker/handlers_test_go.html">handlers_test.go</a>
+  
+    <li><a href="../../../../internal/ports/rest/eventBroker/mocks/mock_go.html">mock.go</a>
+  
+    <li><a href="../../../../internal/ports/rest/eventBroker/presenters_go.html">presenters.go</a>
+  
+    <li><a href="../../../../internal/ports/rest/renderer/render_go.html">render.go</a>
+  
+    <li><a href="../../../../internal/ports/router_go.html">router.go</a>
+  
+    <li><a href="../../../../internal/service/auth/auth_go.html">auth.go</a>
+  
+    <li><a href="../../../../internal/service/auth/auth_test_go.html">auth_test.go</a>
+  
+    <li><a href="../../../../internal/service/auth/mocks/mock_go.html">mock.go</a>
+  
+    <li><a href="../../../../internal/service/events/events_go.html">events.go</a>
+  
+    <li><a href="../../../../internal/service/events/events_test_go.html">events_test.go</a>
+  
+    <li><a href="../../../../internal/service/events/mocks/mock_go.html">mock.go</a>
+  
+    <li><a href="../../../../internal/service/notificationService/email_ch_go.html">email_ch.go</a>
+  
+    <li><a href="../../../../internal/service/notificationService/mocks/mock_notification_channel_go.html">mock_notification_channel.go</a>
+  
+    <li><a href="../../../../internal/service/notificationService/notification_go.html">notification.go</a>
+  
+    <li><a href="../../../../internal/service/notificationService/telegramm_ch_go.html">telegramm_ch.go</a>
+  
+    <li><a href="../../../../internal/service/render/render_go.html">render.go</a>
+  
+    <li><a href="../../../../internal/storage/eventBroker_go.html">eventBroker.go</a>
+  
+    <li><a href="../../../../internal/storage/init_go.html">init.go</a>
+  
+    <li><a href="../../../../internal/storage/tokens_go.html">tokens.go</a>
+  
+    <li><a href="../../../../internal/storage/user_go.html">user.go</a>
+  
+    <li><a href="../../../../pkg/e/e_go.html">e.go</a>
+  
+    <li><a href="../../../../pkg/hash/password_go.html">password.go</a>
+  
+    <li><a href="../../../../pkg/jwt/manager_go.html">manager.go</a>
+  
+    <li><a href="../../../../pkg/jwt/middleware_go.html">middleware.go</a>
+  
+    <li><a href="../../../../templates/bookingForm_html.html">bookingForm.html</a>
+  
+    <li><a href="../../../../templates/bookingList_html.html">bookingList.html</a>
+  
+    <li><a href="../../../../templates/eventBook_html.html">eventBook.html</a>
+  
+    <li><a href="../../../../templates/eventCreate_html.html">eventCreate.html</a>
+  
+    <li><a href="../../../../templates/eventList_html.html">eventList.html</a>
+  
+    <li><a href="../../../../templates/login_html.html">login.html</a>
+  
+    <li><a href="../../../../templates/profile_html.html">profile.html</a>
+  
+    <li><a href="../../../../templates/register_html.html">register.html</a>
+  
+  </ul>
+</div>
+
+  </div>
+</nav>
+
+<main role="main" aria-label="Page internal/ports/rest/auth/handlers.go">
+
+<p>package auth</p>
+
+<p>import (</p>
+
+<pre class="ruby"><span class="ruby-string">&quot;context&quot;</span>
+<span class="ruby-string">&quot;errors&quot;</span>
+<span class="ruby-string">&quot;eventBooker/internal/domain&quot;</span>
+<span class="ruby-string">&quot;eventBooker/pkg/jwt&quot;</span>
+<span class="ruby-string">&quot;net/http&quot;</span>
+
+<span class="ruby-string">&quot;github.com/go-playground/validator/v10&quot;</span>
+<span class="ruby-string">&quot;github.com/rs/zerolog&quot;</span>
+<span class="ruby-string">&quot;github.com/wb-go/wbf/ginext&quot;</span>
+</pre>
+
+<p>)</p>
+
+<p>//go:generate mockgen -source=handlers.go -destination=mocks/mock.go type HandlerAuth interface {</p>
+
+<pre>Register(ctx context.Context, nickname, password string, roles []jwt.Role) error
+Login(ctx context.Context, nickname, password string) (*domain.Tokens, *domain.User, error)
+Refresh(ctx context.Context, token string) (*domain.Tokens, error)</pre>
+
+<p>}</p>
+
+<p>type Handler struct {</p>
+
+<pre class="ruby"><span class="ruby-identifier">logger</span> <span class="ruby-identifier">zerolog</span>.<span class="ruby-constant">Logger</span>
+<span class="ruby-identifier">auth</span>   <span class="ruby-constant">HandlerAuth</span>
+</pre>
+
+<p>}</p>
+
+<p>func NewHandler(logger zerolog.Logger, authService HandlerAuth) *Handler {</p>
+
+<pre>return &amp;Handler{
+        logger: logger,
+        auth:   authService,
+}</pre>
+
+<p>}</p>
+
+<p>// Register регистрирует нового пользователя // @Summary Регистрация пользователя // @Description Регистрация нового пользователя по никнейму и паролю // @Tags auth // @Accept json // @Produce json // @Param input body domain.User true “Данные пользователя” // @Success 200 {string} string “Успешная регистрация” // @Failure 400 {string} string “Некорректные данные” // @Failure 500 {string} string “Ошибка сервиса” // @Router /auth/register [post] func (h *Handler) Register(c *ginext.Context) {</p>
+
+<pre>var register registerRequest
+
+if err := c.Bind(&amp;register); err != nil {
+        h.logger.Warn().Err(err).Msg(&quot;Failed to bind register request&quot;)
+        c.JSON(http.StatusBadRequest, ginext.H{&quot;error&quot;: err.Error()})
+        return
+}
+
+roleToAssign := register.Roles
+if len(roleToAssign) == 0 {
+        roleToAssign = []jwt.Role{jwt.Viewer}
+}
+
+if err := validator.New().Struct(register); err != nil {
+        h.logger.Warn().Err(err).Msg(&quot;Validation failed for register request&quot;)
+        c.JSON(http.StatusBadRequest, ginext.H{&quot;error&quot;: err.Error()})
+        return
+}
+
+err := h.auth.Register(c.Request.Context(), register.Nickname, register.Password, roleToAssign)
+if err != nil {
+        if errors.Is(err, domain.ErrNicknameAlreadyExist) {
+                h.logger.Info().Str(&quot;nickname&quot;, register.Nickname).Msg(&quot;Nickname already exists&quot;)
+                c.JSON(http.StatusBadRequest, ginext.H{&quot;error&quot;: err.Error()})
+                return
+        }
+        h.logger.Error().Err(err).Msg(&quot;Failed to register user&quot;)
+        c.JSON(http.StatusBadRequest, ginext.H{&quot;error&quot;: err.Error()})
+        return
+}
+
+h.logger.Info().Str(&quot;nickname&quot;, register.Nickname).Msg(&quot;User registered successfully&quot;)
+c.JSON(http.StatusOK, ginext.H{&quot;Success&quot;: &quot;success&quot;})</pre>
+
+<p>}</p>
+
+<p>// Login авторизует пользователя и возвращает токены // @Summary Вход в систему // @Description Авторизация пользователя по никнейму и паролю, получение JWT токенов // @Tags auth // @Accept json // @Produce json // @Param input body domain.User true “Данные для входа: никнейм и пароль” // @Success 200 {object} domain.Tokens // @Failure 401 {string} string “Неверные учетные данные” // @Failure 500 {string} string “Ошибка сервиса” // @Router /auth/login [post] func (h *Handler) Login(c *ginext.Context) {</p>
+
+<pre>var logReq loginRequest
+
+if err := c.Bind(&amp;logReq); err != nil {
+        h.logger.Warn().Err(err).Msg(&quot;Failed to bind login request&quot;)
+        c.JSON(http.StatusBadRequest, ginext.H{&quot;error&quot;: err.Error()})
+        return
+}
+
+if err := validator.New().Struct(logReq); err != nil {
+        h.logger.Warn().Err(err).Msg(&quot;Validation failed for login request&quot;)
+        c.JSON(http.StatusBadRequest, ginext.H{&quot;error&quot;: err.Error()})
+        return
+}
+
+tokens, user, err := h.auth.Login(c.Request.Context(), logReq.Nickname, logReq.Password)
+if err != nil {
+        if errors.Is(err, domain.ErrInvalidCredentials) {
+                h.logger.Info().Str(&quot;nickname&quot;, logReq.Nickname).Msg(&quot;Invalid credentials&quot;)
+                c.JSON(http.StatusBadRequest, ginext.H{&quot;error&quot;: err.Error()})
+                return
+        }
+        h.logger.Error().Err(err).Msg(&quot;Failed to login user&quot;)
+        c.JSON(http.StatusInternalServerError, ginext.H{&quot;error&quot;: err.Error()})
+        return
+}
+
+tokenResp := tokenResponse{
+        UserID:       user.ID,
+        Nickname:     user.Nickname,
+        AccessToken:  tokens.AccessToken,
+        RefreshToken: tokens.RefreshToken,
+        CreatedAt:    tokens.CreatedAt,
+        ExpiresAt:    tokens.ExpiresAt,
+        Roles:        user.Roles,
+}
+
+c.SetCookie(
+        &quot;jwt_token&quot;,
+        tokens.AccessToken,
+        3600*24, // cookie lifetime in seconds
+        &quot;/&quot;,
+        &quot;localhost&quot;,
+        false, // secure, true if HTTPS
+        true,  // httpOnly
+)
+
+h.logger.Info().Str(&quot;nickname&quot;, user.Nickname).Str(&quot;userID&quot;, user.ID.String()).Msg(&quot;User logged in successfully&quot;)
+
+c.JSON(http.StatusOK, tokenResp)</pre>
+
+<p>}</p>
+
+<p>// Refresh обновляет токены по refresh токену // @Summary Обновление токенов // @Description Обновляет JWT и refresh токены по действующему refresh токену // @Tags auth // @Accept json // @Produce json // @Param token body string true “Refresh токен” // @Success 200 {object} domain.Tokens // @Failure 401 {string} string “Некорректный refresh токен” // @Failure 500 {string} string “Ошибка при обновлении токенов” // @Router /auth/refresh [post] func (h *Handler) RefreshToken(c *ginext.Context) {</p>
+
+<pre>var refresh refreshRequest
+
+if err := c.ShouldBindJSON(&amp;refresh); err != nil { // Используем ShouldBindJSON
+        h.logger.Warn().Err(err).Msg(&quot;Failed to bind refresh token request&quot;)
+        c.JSON(http.StatusBadRequest, ginext.H{&quot;error&quot;: err.Error()})
+        return
+}
+
+if err := validator.New().Struct(refresh); err != nil {
+        h.logger.Warn().Err(err).Msg(&quot;Validation failed for refresh token request&quot;)
+        c.JSON(http.StatusBadRequest, ginext.H{&quot;error&quot;: err.Error()})
+        return
+}
+
+tokens, err := h.auth.Refresh(c.Request.Context(), refresh.RefreshToken)
+if err != nil {
+        if errors.Is(err, domain.ErrUserNotFound) {
+                h.logger.Info().Msg(&quot;Refresh failed: user not found&quot;)
+                c.JSON(http.StatusBadRequest, ginext.H{&quot;error&quot;: err.Error()})
+                return
+        }
+        h.logger.Error().Err(err).Msg(&quot;Failed to refresh tokens&quot;)
+        c.JSON(http.StatusBadRequest, ginext.H{&quot;error&quot;: err.Error()})
+        return
+}
+
+tokenResp := tokenResponseRefresh{
+        AccessToken:  tokens.AccessToken,
+        RefreshToken: tokens.RefreshToken,
+        CreateAt:     tokens.CreatedAt,
+        ExpiresAt:    tokens.ExpiresAt,
+}
+
+h.logger.Info().Msg(&quot;Tokens refreshed successfully&quot;)
+
+c.JSON(http.StatusOK, ginext.H{&quot;success&quot;: tokenResp})</pre>
+
+<p>}</p>
+
+</main>
+
+
+
+<footer id="validator-badges" role="contentinfo">
+  <p><a href="https://validator.w3.org/check/referer">Validate</a>
+  <p>Generated by <a href="https://ruby.github.io/rdoc/">RDoc</a> 6.1.2.1.
+  <p>Based on <a href="http://deveiate.org/projects/Darkfish-RDoc/">Darkfish</a> by <a href="http://deveiate.org">Michael Granger</a>.
+</footer>
+

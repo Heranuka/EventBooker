@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+<meta charset="UTF-8">
+
+<title>handlers_test.go - RDoc Documentation</title>
+
+<script type="text/javascript">
+  var rdoc_rel_prefix = "../../../../";
+  var index_rel_prefix = "../../../../";
+</script>
+
+<script src="../../../../js/navigation.js" defer></script>
+<script src="../../../../js/search.js" defer></script>
+<script src="../../../../js/search_index.js" defer></script>
+<script src="../../../../js/searcher.js" defer></script>
+<script src="../../../../js/darkfish.js" defer></script>
+
+<link href="../../../../css/fonts.css" rel="stylesheet">
+<link href="../../../../css/rdoc.css" rel="stylesheet">
+
+
+
+
+<body id="top" role="document" class="file">
+<nav role="navigation">
+  <div id="project-navigation">
+    <div id="home-section" role="region" title="Quick navigation" class="nav-section">
+  <h2>
+    <a href="../../../../index.html" rel="home">Home</a>
+  </h2>
+
+  <div id="table-of-contents-navigation">
+    <a href="../../../../table_of_contents.html#pages">Pages</a>
+    <a href="../../../../table_of_contents.html#classes">Classes</a>
+    <a href="../../../../table_of_contents.html#methods">Methods</a>
+  </div>
+</div>
+
+    <div id="search-section" role="search" class="project-section initially-hidden">
+  <form action="#" method="get" accept-charset="utf-8">
+    <div id="search-field-wrapper">
+      <input id="search-field" role="combobox" aria-label="Search"
+             aria-autocomplete="list" aria-controls="search-results"
+             type="text" name="search" placeholder="Search" spellcheck="false"
+             title="Type to search, Up and Down to navigate, Enter to load">
+    </div>
+
+    <ul id="search-results" aria-label="Search Results"
+        aria-busy="false" aria-expanded="false"
+        aria-atomic="false" class="initially-hidden"></ul>
+  </form>
+</div>
+
+  </div>
+
+  
+
+  <div id="project-metadata">
+    <div id="fileindex-section" class="nav-section">
+  <h3>Pages</h3>
+
+  <ul class="link-list">
+  
+    <li><a href="../../../../Dockerfile.html">Dockerfile</a>
+  
+    <li><a href="../../../../Makefile.html">Makefile</a>
+  
+    <li><a href="../../../../README_md.html">README</a>
+  
+    <li><a href="../../../../cmd/main_go.html">main.go</a>
+  
+    <li><a href="../../../../docker-compose_yaml.html">docker-compose.yaml</a>
+  
+    <li><a href="../../../../go_mod.html">go.mod</a>
+  
+    <li><a href="../../../../go_sum.html">go.sum</a>
+  
+    <li><a href="../../../../internal/components/init_go.html">init.go</a>
+  
+    <li><a href="../../../../internal/config/config_go.html">config.go</a>
+  
+    <li><a href="../../../../internal/domain/channel_go.html">channel.go</a>
+  
+    <li><a href="../../../../internal/domain/errors_go.html">errors.go</a>
+  
+    <li><a href="../../../../internal/domain/event_go.html">event.go</a>
+  
+    <li><a href="../../../../internal/domain/notification_go.html">notification.go</a>
+  
+    <li><a href="../../../../internal/domain/status_go.html">status.go</a>
+  
+    <li><a href="../../../../internal/domain/user_go.html">user.go</a>
+  
+    <li><a href="../../../../internal/migrations/000001_create_notifications_table_down_sql.html">000001_create_notifications_table.down.sql</a>
+  
+    <li><a href="../../../../internal/migrations/000001_create_notifications_table_up_sql.html">000001_create_notifications_table.up.sql</a>
+  
+    <li><a href="../../../../internal/ports/rest/auth/handlers_go.html">handlers.go</a>
+  
+    <li><a href="../../../../internal/ports/rest/auth/handlers_test_go.html">handlers_test.go</a>
+  
+    <li><a href="../../../../internal/ports/rest/auth/mocks/mock_go.html">mock.go</a>
+  
+    <li><a href="../../../../internal/ports/rest/auth/presenters_go.html">presenters.go</a>
+  
+    <li><a href="../../../../internal/ports/rest/eventBroker/handlers_go.html">handlers.go</a>
+  
+    <li><a href="../../../../internal/ports/rest/eventBroker/handlers_test_go.html">handlers_test.go</a>
+  
+    <li><a href="../../../../internal/ports/rest/eventBroker/mocks/mock_go.html">mock.go</a>
+  
+    <li><a href="../../../../internal/ports/rest/eventBroker/presenters_go.html">presenters.go</a>
+  
+    <li><a href="../../../../internal/ports/rest/renderer/render_go.html">render.go</a>
+  
+    <li><a href="../../../../internal/ports/router_go.html">router.go</a>
+  
+    <li><a href="../../../../internal/service/auth/auth_go.html">auth.go</a>
+  
+    <li><a href="../../../../internal/service/auth/auth_test_go.html">auth_test.go</a>
+  
+    <li><a href="../../../../internal/service/auth/mocks/mock_go.html">mock.go</a>
+  
+    <li><a href="../../../../internal/service/events/events_go.html">events.go</a>
+  
+    <li><a href="../../../../internal/service/events/events_test_go.html">events_test.go</a>
+  
+    <li><a href="../../../../internal/service/events/mocks/mock_go.html">mock.go</a>
+  
+    <li><a href="../../../../internal/service/notificationService/email_ch_go.html">email_ch.go</a>
+  
+    <li><a href="../../../../internal/service/notificationService/mocks/mock_notification_channel_go.html">mock_notification_channel.go</a>
+  
+    <li><a href="../../../../internal/service/notificationService/notification_go.html">notification.go</a>
+  
+    <li><a href="../../../../internal/service/notificationService/telegramm_ch_go.html">telegramm_ch.go</a>
+  
+    <li><a href="../../../../internal/service/render/render_go.html">render.go</a>
+  
+    <li><a href="../../../../internal/storage/eventBroker_go.html">eventBroker.go</a>
+  
+    <li><a href="../../../../internal/storage/init_go.html">init.go</a>
+  
+    <li><a href="../../../../internal/storage/tokens_go.html">tokens.go</a>
+  
+    <li><a href="../../../../internal/storage/user_go.html">user.go</a>
+  
+    <li><a href="../../../../pkg/e/e_go.html">e.go</a>
+  
+    <li><a href="../../../../pkg/hash/password_go.html">password.go</a>
+  
+    <li><a href="../../../../pkg/jwt/manager_go.html">manager.go</a>
+  
+    <li><a href="../../../../pkg/jwt/middleware_go.html">middleware.go</a>
+  
+    <li><a href="../../../../templates/bookingForm_html.html">bookingForm.html</a>
+  
+    <li><a href="../../../../templates/bookingList_html.html">bookingList.html</a>
+  
+    <li><a href="../../../../templates/eventBook_html.html">eventBook.html</a>
+  
+    <li><a href="../../../../templates/eventCreate_html.html">eventCreate.html</a>
+  
+    <li><a href="../../../../templates/eventList_html.html">eventList.html</a>
+  
+    <li><a href="../../../../templates/login_html.html">login.html</a>
+  
+    <li><a href="../../../../templates/profile_html.html">profile.html</a>
+  
+    <li><a href="../../../../templates/register_html.html">register.html</a>
+  
+  </ul>
+</div>
+
+  </div>
+</nav>
+
+<main role="main" aria-label="Page internal/ports/rest/eventBroker/handlers_test.go">
+
+<p>package eventbroker_test</p>
+
+<p>import (</p>
+
+<pre class="ruby"><span class="ruby-string">&quot;context&quot;</span>
+<span class="ruby-string">&quot;errors&quot;</span>
+<span class="ruby-string">&quot;net/http&quot;</span>
+<span class="ruby-string">&quot;net/http/httptest&quot;</span>
+<span class="ruby-string">&quot;strings&quot;</span>
+<span class="ruby-string">&quot;testing&quot;</span>
+
+<span class="ruby-string">&quot;eventBooker/internal/config&quot;</span>
+<span class="ruby-string">&quot;eventBooker/internal/domain&quot;</span>
+<span class="ruby-identifier">eventbroker</span> <span class="ruby-string">&quot;eventBooker/internal/ports/rest/eventBroker&quot;</span>
+<span class="ruby-identifier">mock_eventbroker</span> <span class="ruby-string">&quot;eventBooker/internal/ports/rest/eventBroker/mocks&quot;</span>
+
+<span class="ruby-string">&quot;eventBooker/pkg/jwt&quot;</span>
+
+<span class="ruby-string">&quot;github.com/gin-gonic/gin&quot;</span>
+<span class="ruby-string">&quot;github.com/golang/mock/gomock&quot;</span>
+<span class="ruby-string">&quot;github.com/google/uuid&quot;</span>
+<span class="ruby-string">&quot;github.com/rs/zerolog&quot;</span>
+<span class="ruby-string">&quot;github.com/stretchr/testify/assert&quot;</span>
+</pre>
+
+<p>)</p>
+
+<p>func setupRouter(t *testing.T) (*gin.Engine, *mock_eventbroker.MockEventHandler, *mock_eventbroker.MockBookingHandler, *mock_eventbroker.MockNotification, uuid.UUID) {</p>
+
+<pre>ctrl := gomock.NewController(t)
+mockEventHandler := mock_eventbroker.NewMockEventHandler(ctrl)
+mockBookingHandler := mock_eventbroker.NewMockBookingHandler(ctrl)
+mockNotifier := mock_eventbroker.NewMockNotification(ctrl)
+logger := zerolog.Nop()
+cfg := &amp;config.Config{}
+handler := eventbroker.NewHandler(cfg, logger, mockEventHandler, mockBookingHandler, mockNotifier)
+
+router := gin.New()
+
+userID := uuid.New()
+
+// Middleware для вставки userInfo (авторизация)
+router.Use(func(c *gin.Context) {
+        c.Request = c.Request.WithContext(context.WithValue(c.Request.Context(), &quot;userInfo&quot;, &amp;jwt.UserInfo{
+                UserID: userID,
+        }))
+        c.Next()
+})
+
+// Роуты
+router.POST(&quot;/events&quot;, handler.Create)
+router.GET(&quot;/events/:id&quot;, handler.Get)
+router.POST(&quot;/events/:id/book&quot;, handler.BookSeat)
+router.POST(&quot;/bookings/:booking_id/confirm&quot;, handler.Confirm)
+router.POST(&quot;/bookings/:booking_id/cancel&quot;, handler.Cancel)
+router.GET(&quot;/profile&quot;, handler.ShowProfile)
+router.POST(&quot;/profile&quot;, handler.UpdateProfile)
+router.GET(&quot;/events/:id/book&quot;, handler.ShowBookingForm)
+router.GET(&quot;/events/:id/detail&quot;, handler.ShowEventDetail)
+router.GET(&quot;/events&quot;, handler.ShowEventList)
+
+return router, mockEventHandler, mockBookingHandler, mockNotifier, userID</pre>
+
+<p>}</p>
+
+<p>func setupRouterNoAuth(t *testing.T, handler *eventbroker.Handler) *gin.Engine {</p>
+
+<pre>router := gin.New()
+router.POST(&quot;/bookings/:booking_id/confirm&quot;, handler.Confirm)
+router.POST(&quot;/bookings/:booking_id/cancel&quot;, handler.Cancel)
+return router</pre>
+
+<p>}</p>
+
+<p>func TestCreateBindError(t *testing.T) {</p>
+
+<pre>router, _, _, _, _ := setupRouter(t)
+
+req := httptest.NewRequest(http.MethodPost, &quot;/events&quot;, strings.NewReader(&quot;invalid json&quot;))
+req.Header.Set(&quot;Content-Type&quot;, &quot;application/json&quot;)
+w := httptest.NewRecorder()
+
+router.ServeHTTP(w, req)
+
+assert.Equal(t, http.StatusBadRequest, w.Code)</pre>
+
+<p>}</p>
+
+<p>func TestGetEvent(t *testing.T) {</p>
+
+<pre>router, mockEv, _, _, _ := setupRouter(t)
+id := uuid.New()
+
+t.Run(&quot;success&quot;, func(t *testing.T) {
+        ev := &amp;domain.Event{ID: id, Name: &quot;Event1&quot;}
+
+        mockEv.EXPECT().Get(gomock.Any(), id).Return(ev, nil).Times(1)
+
+        req := httptest.NewRequest(http.MethodGet, &quot;/events/&quot;+id.String(), nil)
+        w := httptest.NewRecorder()
+        router.ServeHTTP(w, req)
+
+        assert.Equal(t, http.StatusOK, w.Code)
+        assert.Contains(t, w.Body.String(), &quot;Event1&quot;)
+})
+
+t.Run(&quot;invalid id&quot;, func(t *testing.T) {
+        req := httptest.NewRequest(http.MethodGet, &quot;/events/bad-uuid&quot;, nil)
+        w := httptest.NewRecorder()
+        router.ServeHTTP(w, req)
+        assert.Equal(t, http.StatusBadRequest, w.Code)
+})
+
+t.Run(&quot;not found&quot;, func(t *testing.T) {
+        mockEv.EXPECT().Get(gomock.Any(), id).Return(nil, errors.New(&quot;not found&quot;)).Times(1)
+        req := httptest.NewRequest(http.MethodGet, &quot;/events/&quot;+id.String(), nil)
+        w := httptest.NewRecorder()
+        router.ServeHTTP(w, req)
+        assert.Equal(t, http.StatusNotFound, w.Code)
+})</pre>
+
+<p>}</p>
+
+<p>func TestBookSeat(t *testing.T) {</p>
+
+<pre>router, _, mockBk, _, userID := setupRouter(t)
+
+eventID := uuid.New()
+seatID := 3
+
+formBody := &quot;seat_id=3&quot;
+req := httptest.NewRequest(http.MethodPost, &quot;/events/&quot;+eventID.String()+&quot;/book&quot;, strings.NewReader(formBody))
+req.Header.Set(&quot;Content-Type&quot;, &quot;application/x-www-form-urlencoded&quot;)
+w := httptest.NewRecorder()
+
+mockBk.EXPECT().
+        BookSeat(gomock.Any(), eventID, userID, &amp;seatID).
+        Return(uuid.New(), nil).
+        Times(1)
+
+router.ServeHTTP(w, req)
+assert.Equal(t, http.StatusSeeOther, w.Code)</pre>
+
+<p>}</p>
+
+<p>func TestConfirmBooking(t *testing.T) {</p>
+
+<pre>bookingID := uuid.New()
+userID := uuid.New()
+
+ctrl := gomock.NewController(t)
+mockBk := mock_eventbroker.NewMockBookingHandler(ctrl)
+mockNotif := mock_eventbroker.NewMockNotification(ctrl)
+logger := zerolog.Nop()
+cfg := &amp;config.Config{}
+handler := eventbroker.NewHandler(cfg, logger, nil, mockBk, mockNotif)
+
+t.Run(&quot;success&quot;, func(t *testing.T) {
+        router := gin.New()
+        router.Use(func(c *gin.Context) {
+                c.Request = c.Request.WithContext(context.WithValue(c.Request.Context(), &quot;userInfo&quot;, &amp;jwt.UserInfo{
+                        UserID: userID,
+                }))
+                c.Next()
+        })
+        router.POST(&quot;/bookings/:booking_id/confirm&quot;, handler.Confirm)
+
+        mockBk.EXPECT().Confirm(gomock.Any(), bookingID, userID).Return(nil).Times(1)
+
+        req := httptest.NewRequest(http.MethodPost, &quot;/bookings/&quot;+bookingID.String()+&quot;/confirm&quot;, nil)
+        w := httptest.NewRecorder()
+        router.ServeHTTP(w, req)
+
+        assert.Equal(t, http.StatusNoContent, w.Code)
+})
+
+t.Run(&quot;invalid booking id&quot;, func(t *testing.T) {
+        router, _, _, _, _ := setupRouter(t)
+
+        req := httptest.NewRequest(http.MethodPost, &quot;/bookings/invalid/confirm&quot;, nil)
+        w := httptest.NewRecorder()
+
+        router.ServeHTTP(w, req)
+
+        assert.Equal(t, http.StatusBadRequest, w.Code)
+})
+
+t.Run(&quot;unauthorized&quot;, func(t *testing.T) {
+        router := gin.New()
+        router.POST(&quot;/bookings/:booking_id/confirm&quot;, handler.Confirm)
+
+        req := httptest.NewRequest(http.MethodPost, &quot;/bookings/&quot;+bookingID.String()+&quot;/confirm&quot;, nil)
+        w := httptest.NewRecorder()
+        router.ServeHTTP(w, req)
+
+        assert.Equal(t, http.StatusUnauthorized, w.Code)
+})
+
+t.Run(&quot;service error&quot;, func(t *testing.T) {
+        router := gin.New()
+        router.Use(func(c *gin.Context) {
+                c.Request = c.Request.WithContext(context.WithValue(c.Request.Context(), &quot;userInfo&quot;, &amp;jwt.UserInfo{
+                        UserID: userID,
+                }))
+                c.Next()
+        })
+        router.POST(&quot;/bookings/:booking_id/confirm&quot;, handler.Confirm)
+
+        mockBk.EXPECT().Confirm(gomock.Any(), bookingID, userID).Return(errors.New(&quot;fail&quot;)).Times(1)
+
+        req := httptest.NewRequest(http.MethodPost, &quot;/bookings/&quot;+bookingID.String()+&quot;/confirm&quot;, nil)
+        w := httptest.NewRecorder()
+        router.ServeHTTP(w, req)
+
+        assert.Equal(t, http.StatusInternalServerError, w.Code)
+})</pre>
+
+<p>}</p>
+
+<p>func TestCancelBooking(t *testing.T) {</p>
+
+<pre>ctrl := gomock.NewController(t)
+defer ctrl.Finish()
+
+mockEv := mock_eventbroker.NewMockEventHandler(ctrl)
+mockBk := mock_eventbroker.NewMockBookingHandler(ctrl)
+mockNotif := mock_eventbroker.NewMockNotification(ctrl)
+
+logger := zerolog.Nop()
+cfg := &amp;config.Config{}
+handler := eventbroker.NewHandler(cfg, logger, mockEv, mockBk, mockNotif)
+
+router := gin.New()
+userID := uuid.New()
+
+router.Use(func(c *gin.Context) {
+        c.Request = c.Request.WithContext(context.WithValue(c.Request.Context(), &quot;userInfo&quot;, &amp;jwt.UserInfo{UserID: userID}))
+        c.Next()
+})
+
+router.POST(&quot;/bookings/:booking_id/cancel&quot;, handler.Cancel)
+
+bookingID := uuid.New()
+
+t.Run(&quot;success with notification&quot;, func(t *testing.T) {
+        w := httptest.NewRecorder()
+        req := httptest.NewRequest(http.MethodPost, &quot;/bookings/&quot;+bookingID.String()+&quot;/cancel&quot;, nil)
+
+        gomock.InOrder(
+                mockBk.EXPECT().Cancel(gomock.Any(), bookingID, userID).Return(nil).Times(1),
+                mockBk.EXPECT().GetContactByBookingID(gomock.Any(), bookingID).Return(&quot;email@example.com&quot;, &quot;telegram-id&quot;, nil).Times(1),
+                mockBk.EXPECT().InsertBookingCancelledEvent(gomock.Any(), gomock.Any()).Return(nil).Times(1),
+                mockNotif.EXPECT().NotifyUserBookingCanceled(gomock.Any(), cfg, &quot;email@example.com&quot;, &quot;telegram-id&quot;, bookingID).Return(nil).Times(1),
+        )
+
+        router.ServeHTTP(w, req)
+        assert.Equal(t, http.StatusNoContent, w.Code)
+})
+
+t.Run(&quot;success without notification&quot;, func(t *testing.T) {
+        w := httptest.NewRecorder()
+        req := httptest.NewRequest(http.MethodPost, &quot;/bookings/&quot;+bookingID.String()+&quot;/cancel&quot;, nil)
+
+        gomock.InOrder(
+                mockBk.EXPECT().Cancel(gomock.Any(), bookingID, userID).Return(nil).Times(1),
+                mockBk.EXPECT().GetContactByBookingID(gomock.Any(), bookingID).Return(&quot;&quot;, &quot;&quot;, nil).AnyTimes(),
+        )
+
+        router.ServeHTTP(w, req)
+        assert.Equal(t, http.StatusNoContent, w.Code)
+})
+
+t.Run(&quot;invalid booking id&quot;, func(t *testing.T) {
+        w := httptest.NewRecorder()
+        req := httptest.NewRequest(http.MethodPost, &quot;/bookings/invalid/cancel&quot;, nil)
+
+        router.ServeHTTP(w, req)
+        assert.Equal(t, http.StatusBadRequest, w.Code)
+})
+
+t.Run(&quot;unauthorized&quot;, func(t *testing.T) {
+        ctrl := gomock.NewController(t)
+        defer ctrl.Finish()
+
+        mockBk := mock_eventbroker.NewMockBookingHandler(ctrl)
+        mockEv := mock_eventbroker.NewMockEventHandler(ctrl)
+        mockNotif := mock_eventbroker.NewMockNotification(ctrl)
+
+        handler := eventbroker.NewHandler(cfg, logger, mockEv, mockBk, mockNotif)
+
+        router := gin.New()
+
+        router.POST(&quot;/bookings/:booking_id/cancel&quot;, handler.Cancel)
+
+        req := httptest.NewRequest(http.MethodPost, &quot;/bookings/&quot;+bookingID.String()+&quot;/cancel&quot;, nil)
+        w := httptest.NewRecorder()
+        router.ServeHTTP(w, req)
+
+        assert.Equal(t, http.StatusUnauthorized, w.Code)
+})
+
+t.Run(&quot;service error&quot;, func(t *testing.T) {
+        w := httptest.NewRecorder()
+        req := httptest.NewRequest(http.MethodPost, &quot;/bookings/&quot;+bookingID.String()+&quot;/cancel&quot;, nil)
+
+        mockBk.EXPECT().Cancel(gomock.Any(), bookingID, userID).Return(errors.New(&quot;fail&quot;)).Times(1)
+
+        router.ServeHTTP(w, req)
+        assert.Equal(t, http.StatusInternalServerError, w.Code)
+})</pre>
+
+<p>}</p>
+
+</main>
+
+
+
+<footer id="validator-badges" role="contentinfo">
+  <p><a href="https://validator.w3.org/check/referer">Validate</a>
+  <p>Generated by <a href="https://ruby.github.io/rdoc/">RDoc</a> 6.1.2.1.
+  <p>Based on <a href="http://deveiate.org/projects/Darkfish-RDoc/">Darkfish</a> by <a href="http://deveiate.org">Michael Granger</a>.
+</footer>
+

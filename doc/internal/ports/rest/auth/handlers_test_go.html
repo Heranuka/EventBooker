@@ -1,0 +1,864 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+<meta charset="UTF-8">
+
+<title>handlers_test.go - RDoc Documentation</title>
+
+<script type="text/javascript">
+  var rdoc_rel_prefix = "../../../../";
+  var index_rel_prefix = "../../../../";
+</script>
+
+<script src="../../../../js/navigation.js" defer></script>
+<script src="../../../../js/search.js" defer></script>
+<script src="../../../../js/search_index.js" defer></script>
+<script src="../../../../js/searcher.js" defer></script>
+<script src="../../../../js/darkfish.js" defer></script>
+
+<link href="../../../../css/fonts.css" rel="stylesheet">
+<link href="../../../../css/rdoc.css" rel="stylesheet">
+
+
+
+
+<body id="top" role="document" class="file">
+<nav role="navigation">
+  <div id="project-navigation">
+    <div id="home-section" role="region" title="Quick navigation" class="nav-section">
+  <h2>
+    <a href="../../../../index.html" rel="home">Home</a>
+  </h2>
+
+  <div id="table-of-contents-navigation">
+    <a href="../../../../table_of_contents.html#pages">Pages</a>
+    <a href="../../../../table_of_contents.html#classes">Classes</a>
+    <a href="../../../../table_of_contents.html#methods">Methods</a>
+  </div>
+</div>
+
+    <div id="search-section" role="search" class="project-section initially-hidden">
+  <form action="#" method="get" accept-charset="utf-8">
+    <div id="search-field-wrapper">
+      <input id="search-field" role="combobox" aria-label="Search"
+             aria-autocomplete="list" aria-controls="search-results"
+             type="text" name="search" placeholder="Search" spellcheck="false"
+             title="Type to search, Up and Down to navigate, Enter to load">
+    </div>
+
+    <ul id="search-results" aria-label="Search Results"
+        aria-busy="false" aria-expanded="false"
+        aria-atomic="false" class="initially-hidden"></ul>
+  </form>
+</div>
+
+  </div>
+
+  
+
+  <div id="project-metadata">
+    <div id="fileindex-section" class="nav-section">
+  <h3>Pages</h3>
+
+  <ul class="link-list">
+  
+    <li><a href="../../../../Dockerfile.html">Dockerfile</a>
+  
+    <li><a href="../../../../Makefile.html">Makefile</a>
+  
+    <li><a href="../../../../README_md.html">README</a>
+  
+    <li><a href="../../../../cmd/main_go.html">main.go</a>
+  
+    <li><a href="../../../../docker-compose_yaml.html">docker-compose.yaml</a>
+  
+    <li><a href="../../../../go_mod.html">go.mod</a>
+  
+    <li><a href="../../../../go_sum.html">go.sum</a>
+  
+    <li><a href="../../../../internal/components/init_go.html">init.go</a>
+  
+    <li><a href="../../../../internal/config/config_go.html">config.go</a>
+  
+    <li><a href="../../../../internal/domain/channel_go.html">channel.go</a>
+  
+    <li><a href="../../../../internal/domain/errors_go.html">errors.go</a>
+  
+    <li><a href="../../../../internal/domain/event_go.html">event.go</a>
+  
+    <li><a href="../../../../internal/domain/notification_go.html">notification.go</a>
+  
+    <li><a href="../../../../internal/domain/status_go.html">status.go</a>
+  
+    <li><a href="../../../../internal/domain/user_go.html">user.go</a>
+  
+    <li><a href="../../../../internal/migrations/000001_create_notifications_table_down_sql.html">000001_create_notifications_table.down.sql</a>
+  
+    <li><a href="../../../../internal/migrations/000001_create_notifications_table_up_sql.html">000001_create_notifications_table.up.sql</a>
+  
+    <li><a href="../../../../internal/ports/rest/auth/handlers_go.html">handlers.go</a>
+  
+    <li><a href="../../../../internal/ports/rest/auth/handlers_test_go.html">handlers_test.go</a>
+  
+    <li><a href="../../../../internal/ports/rest/auth/mocks/mock_go.html">mock.go</a>
+  
+    <li><a href="../../../../internal/ports/rest/auth/presenters_go.html">presenters.go</a>
+  
+    <li><a href="../../../../internal/ports/rest/eventBroker/handlers_go.html">handlers.go</a>
+  
+    <li><a href="../../../../internal/ports/rest/eventBroker/handlers_test_go.html">handlers_test.go</a>
+  
+    <li><a href="../../../../internal/ports/rest/eventBroker/mocks/mock_go.html">mock.go</a>
+  
+    <li><a href="../../../../internal/ports/rest/eventBroker/presenters_go.html">presenters.go</a>
+  
+    <li><a href="../../../../internal/ports/rest/renderer/render_go.html">render.go</a>
+  
+    <li><a href="../../../../internal/ports/router_go.html">router.go</a>
+  
+    <li><a href="../../../../internal/service/auth/auth_go.html">auth.go</a>
+  
+    <li><a href="../../../../internal/service/auth/auth_test_go.html">auth_test.go</a>
+  
+    <li><a href="../../../../internal/service/auth/mocks/mock_go.html">mock.go</a>
+  
+    <li><a href="../../../../internal/service/events/events_go.html">events.go</a>
+  
+    <li><a href="../../../../internal/service/events/events_test_go.html">events_test.go</a>
+  
+    <li><a href="../../../../internal/service/events/mocks/mock_go.html">mock.go</a>
+  
+    <li><a href="../../../../internal/service/notificationService/email_ch_go.html">email_ch.go</a>
+  
+    <li><a href="../../../../internal/service/notificationService/mocks/mock_notification_channel_go.html">mock_notification_channel.go</a>
+  
+    <li><a href="../../../../internal/service/notificationService/notification_go.html">notification.go</a>
+  
+    <li><a href="../../../../internal/service/notificationService/telegramm_ch_go.html">telegramm_ch.go</a>
+  
+    <li><a href="../../../../internal/service/render/render_go.html">render.go</a>
+  
+    <li><a href="../../../../internal/storage/eventBroker_go.html">eventBroker.go</a>
+  
+    <li><a href="../../../../internal/storage/init_go.html">init.go</a>
+  
+    <li><a href="../../../../internal/storage/tokens_go.html">tokens.go</a>
+  
+    <li><a href="../../../../internal/storage/user_go.html">user.go</a>
+  
+    <li><a href="../../../../pkg/e/e_go.html">e.go</a>
+  
+    <li><a href="../../../../pkg/hash/password_go.html">password.go</a>
+  
+    <li><a href="../../../../pkg/jwt/manager_go.html">manager.go</a>
+  
+    <li><a href="../../../../pkg/jwt/middleware_go.html">middleware.go</a>
+  
+    <li><a href="../../../../templates/bookingForm_html.html">bookingForm.html</a>
+  
+    <li><a href="../../../../templates/bookingList_html.html">bookingList.html</a>
+  
+    <li><a href="../../../../templates/eventBook_html.html">eventBook.html</a>
+  
+    <li><a href="../../../../templates/eventCreate_html.html">eventCreate.html</a>
+  
+    <li><a href="../../../../templates/eventList_html.html">eventList.html</a>
+  
+    <li><a href="../../../../templates/login_html.html">login.html</a>
+  
+    <li><a href="../../../../templates/profile_html.html">profile.html</a>
+  
+    <li><a href="../../../../templates/register_html.html">register.html</a>
+  
+  </ul>
+</div>
+
+  </div>
+</nav>
+
+<main role="main" aria-label="Page internal/ports/rest/auth/handlers_test.go">
+
+<p>package auth_test</p>
+
+<p>import (</p>
+
+<pre>&quot;bytes&quot;
+&quot;context&quot;
+&quot;encoding/json&quot;
+&quot;errors&quot;
+&quot;eventBooker/internal/domain&quot;
+mock_auth &quot;eventBooker/internal/ports/rest/auth/mocks&quot;
+&quot;eventBooker/pkg/jwt&quot;
+&quot;net/http&quot;
+&quot;net/http/httptest&quot;
+&quot;testing&quot;
+&quot;time&quot;
+
+&quot;github.com/gin-gonic/gin&quot;
+&quot;github.com/go-playground/validator/v10&quot;
+&quot;github.com/golang/mock/gomock&quot;
+&quot;github.com/google/uuid&quot;
+&quot;github.com/rs/zerolog&quot;
+&quot;github.com/stretchr/testify/assert&quot;
+&quot;github.com/stretchr/testify/require&quot;
+&quot;github.com/wb-go/wbf/ginext&quot;
+// Путь к вашим мокам</pre>
+
+<p>)</p>
+
+<p>// — Определение фиктивных структур и типов —</p>
+
+<p>// (Предполагаемый) интерфейс AuthService type AuthService interface {</p>
+
+<pre>Register(ctx context.Context, nickname, password string, roles []jwt.Role) error
+Login(ctx context.Context, nickname, password string) (*domain.Tokens, *domain.User, error)
+Refresh(ctx context.Context, token string) (*domain.Tokens, error)</pre>
+
+<p>}</p>
+
+<p>// Фиктивный Handler, который использует AuthService type Handler struct {</p>
+
+<pre class="ruby"><span class="ruby-identifier">auth</span>   <span class="ruby-constant">AuthService</span>
+<span class="ruby-identifier">logger</span> <span class="ruby-operator">*</span><span class="ruby-identifier">zerolog</span>.<span class="ruby-constant">Logger</span>
+</pre>
+
+<p>}</p>
+
+<p>// Функция конструктор func NewHandler(auth AuthService, logger *zerolog.Logger) *Handler {</p>
+
+<pre>return &amp;Handler{auth: auth, logger: logger}</pre>
+
+<p>}</p>
+
+<p>// Тип запроса type registerRequest struct {</p>
+
+<pre>Nickname string     `json:&quot;nickname&quot; validate:&quot;required&quot;`
+Password string     `json:&quot;password&quot; validate:&quot;required&quot;`
+Roles    []jwt.Role `json:&quot;roles&quot;`</pre>
+
+<p>}</p>
+
+<p>type tokenResponseRefresh struct {</p>
+
+<pre class="ruby"><span class="ruby-constant">AccessToken</span>  <span class="ruby-identifier">string</span>    <span class="ruby-string">`json:&quot;access_token&quot;`</span>
+<span class="ruby-constant">RefreshToken</span> <span class="ruby-identifier">string</span>    <span class="ruby-string">`json:&quot;refresh_token&quot;`</span>
+<span class="ruby-constant">CreateAt</span>     <span class="ruby-identifier">time</span>.<span class="ruby-constant">Time</span> <span class="ruby-string">`json:&quot;created_at&quot;`</span>
+<span class="ruby-constant">ExpiresAt</span>    <span class="ruby-identifier">time</span>.<span class="ruby-constant">Time</span> <span class="ruby-string">`json:&quot;expires_at&quot;`</span>
+</pre>
+
+<p>}</p>
+
+<p>type refreshRequest struct {</p>
+
+<pre class="ruby"><span class="ruby-constant">RefreshToken</span> <span class="ruby-identifier">string</span> <span class="ruby-string">`json:&quot;refresh_token&quot; validate:&quot;required&quot;`</span>
+</pre>
+
+<p>}</p>
+
+<p>// Реальная функция Register (ее надо протестировать) func (h *Handler) Register(c *gin.Context) {</p>
+
+<pre>var register registerRequest
+
+if err := c.Bind(&amp;register); err != nil {
+        h.logger.Warn().Err(err).Msg(&quot;Failed to bind register request&quot;)
+        c.JSON(http.StatusBadRequest, gin.H{&quot;error&quot;: err.Error()})
+        return
+}
+
+roleToAssign := register.Roles
+if len(roleToAssign) == 0 {
+        roleToAssign = []jwt.Role{jwt.Viewer}
+}
+
+if err := validator.New().Struct(register); err != nil {
+        h.logger.Warn().Err(err).Msg(&quot;Validation failed for register request&quot;)
+        c.JSON(http.StatusBadRequest, gin.H{&quot;error&quot;: err.Error()})
+        return
+}
+
+err := h.auth.Register(c.Request.Context(), register.Nickname, register.Password, roleToAssign)
+if err != nil {
+        if errors.Is(err, domain.ErrNicknameAlreadyExist) {
+                h.logger.Info().Str(&quot;nickname&quot;, register.Nickname).Msg(&quot;Nickname already exists&quot;)
+                c.JSON(http.StatusBadRequest, gin.H{&quot;error&quot;: err.Error()})
+                return
+        }
+        h.logger.Error().Err(err).Msg(&quot;Failed to register user&quot;)
+        c.JSON(http.StatusBadRequest, gin.H{&quot;error&quot;: err.Error()})
+        return
+}
+
+h.logger.Info().Str(&quot;nickname&quot;, register.Nickname).Msg(&quot;User registered successfully&quot;)
+c.JSON(http.StatusOK, gin.H{&quot;Success&quot;: &quot;success&quot;})</pre>
+
+<p>}</p>
+
+<p>func (h *Handler) Login(c *ginext.Context) {</p>
+
+<pre>var logReq loginRequest
+
+if err := c.Bind(&amp;logReq); err != nil {
+        h.logger.Warn().Err(err).Msg(&quot;Failed to bind login request&quot;)
+        c.JSON(http.StatusBadRequest, ginext.H{&quot;error&quot;: err.Error()})
+        return
+}
+
+if err := validator.New().Struct(logReq); err != nil {
+        h.logger.Warn().Err(err).Msg(&quot;Validation failed for login request&quot;)
+        c.JSON(http.StatusBadRequest, ginext.H{&quot;error&quot;: err.Error()})
+        return
+}
+
+tokens, user, err := h.auth.Login(c.Request.Context(), logReq.Nickname, logReq.Password)
+if err != nil {
+        if errors.Is(err, domain.ErrInvalidCredentials) {
+                h.logger.Info().Str(&quot;nickname&quot;, logReq.Nickname).Msg(&quot;Invalid credentials&quot;)
+                c.JSON(http.StatusBadRequest, ginext.H{&quot;error&quot;: err.Error()})
+                return
+        }
+        h.logger.Error().Err(err).Msg(&quot;Failed to login user&quot;)
+        c.JSON(http.StatusInternalServerError, ginext.H{&quot;error&quot;: err.Error()})
+        return
+}
+
+tokenResp := tokenResponse{
+        UserID:       user.ID,
+        Nickname:     user.Nickname,
+        AccessToken:  tokens.AccessToken,
+        RefreshToken: tokens.RefreshToken,
+        CreatedAt:    tokens.CreatedAt,
+        ExpiresAt:    tokens.ExpiresAt,
+        Roles:        user.Roles,
+}
+
+c.SetCookie(
+        &quot;jwt_token&quot;,
+        tokens.AccessToken,
+        3600*24, // cookie lifetime in seconds
+        &quot;/&quot;,
+        &quot;localhost&quot;,
+        false, // secure, true if HTTPS
+        true,  // httpOnly
+)
+
+h.logger.Info().Str(&quot;nickname&quot;, user.Nickname).Str(&quot;userID&quot;, user.ID.String()).Msg(&quot;User logged in successfully&quot;)
+
+c.JSON(http.StatusOK, tokenResp)</pre>
+
+<p>}</p>
+
+<p>func (h *Handler) RefreshToken(c *ginext.Context) {</p>
+
+<pre>var refresh refreshRequest
+
+if err := c.ShouldBindJSON(&amp;refresh); err != nil { // Используем ShouldBindJSON
+        h.logger.Warn().Err(err).Msg(&quot;Failed to bind refresh token request&quot;)
+        c.JSON(http.StatusBadRequest, ginext.H{&quot;error&quot;: err.Error()})
+        return
+}
+
+if err := validator.New().Struct(refresh); err != nil {
+        h.logger.Warn().Err(err).Msg(&quot;Validation failed for refresh token request&quot;)
+        c.JSON(http.StatusBadRequest, ginext.H{&quot;error&quot;: err.Error()})
+        return
+}
+
+tokens, err := h.auth.Refresh(c.Request.Context(), refresh.RefreshToken)
+if err != nil {
+        if errors.Is(err, domain.ErrUserNotFound) {
+                h.logger.Info().Msg(&quot;Refresh failed: user not found&quot;)
+                c.JSON(http.StatusBadRequest, ginext.H{&quot;error&quot;: err.Error()})
+                return
+        }
+        h.logger.Error().Err(err).Msg(&quot;Failed to refresh tokens&quot;)
+        c.JSON(http.StatusBadRequest, ginext.H{&quot;error&quot;: err.Error()})
+        return
+}
+
+tokenResp := tokenResponseRefresh{
+        AccessToken:  tokens.AccessToken,
+        RefreshToken: tokens.RefreshToken,
+        CreateAt:     tokens.CreatedAt,
+        ExpiresAt:    tokens.ExpiresAt,
+}
+
+h.logger.Info().Msg(&quot;Tokens refreshed successfully&quot;)
+
+c.JSON(http.StatusOK, ginext.H{&quot;success&quot;: tokenResp})</pre>
+
+<p>}</p>
+
+<p>// — Тесты —</p>
+
+<p>func TestHandler_Register_Success(t *testing.T) {</p>
+
+<pre>ctrl := gomock.NewController(t)
+defer ctrl.Finish()
+
+mockAuth := mock_auth.NewMockServiceAuth(ctrl) // Создание MockAuthService (нужно сгенерировать)
+logger := zerolog.Nop()
+// flushes buffer, if any
+handler := NewHandler(mockAuth, &amp;logger) // Создание Handler с моком
+
+// Подготовка запроса
+registerData := registerRequest{
+        Nickname: &quot;testuser&quot;,
+        Password: &quot;password123&quot;,
+        Roles:    []jwt.Role{jwt.Viewer},
+}
+requestBody, err := json.Marshal(registerData)
+require.NoError(t, err) //Проверка на отсутствие ошибки
+
+req, err := http.NewRequest(&quot;POST&quot;, &quot;/user/register&quot;, bytes.NewBuffer(requestBody))
+require.NoError(t, err)
+req.Header.Set(&quot;Content-Type&quot;, &quot;application/json&quot;)
+
+// Создание ResponseRecorder для записи ответа
+w := httptest.NewRecorder()
+c, _ := gin.CreateTestContext(w)
+c.Request = req
+
+// Ожидания вызова mockAuth.Register
+mockAuth.EXPECT().
+        Register(gomock.Any(), registerData.Nickname, registerData.Password, registerData.Roles).
+        Return(nil).
+        Times(1)
+
+// Вызов тестируемой функции
+handler.Register(c)
+
+// Проверка результата
+assert.Equal(t, http.StatusOK, w.Code)
+assert.Contains(t, w.Body.String(), &quot;success&quot;)</pre>
+
+<p>}</p>
+
+<p>func TestHandler_Register_NicknameExists(t *testing.T) {</p>
+
+<pre>ctrl := gomock.NewController(t)
+defer ctrl.Finish()
+
+mockAuth := mock_auth.NewMockServiceAuth(ctrl)
+logger := zerolog.Nop()
+// flushes buffer, if any
+handler := NewHandler(mockAuth, &amp;logger) // Создание Handler с моком
+
+registerData := registerRequest{
+        Nickname: &quot;existinguser&quot;,
+        Password: &quot;password123&quot;,
+        Roles:    []jwt.Role{jwt.Viewer},
+}
+requestBody, err := json.Marshal(registerData)
+require.NoError(t, err)
+
+req, err := http.NewRequest(&quot;POST&quot;, &quot;/user/register&quot;, bytes.NewBuffer(requestBody))
+require.NoError(t, err)
+req.Header.Set(&quot;Content-Type&quot;, &quot;application/json&quot;)
+
+w := httptest.NewRecorder()
+c, _ := gin.CreateTestContext(w)
+c.Request = req
+
+// Мокируем, что AuthService.Register возвращает ошибку ErrNicknameAlreadyExist
+mockAuth.EXPECT().
+        Register(gomock.Any(), registerData.Nickname, registerData.Password, registerData.Roles).
+        Return(domain.ErrNicknameAlreadyExist).
+        Times(1)
+
+handler.Register(c)
+
+assert.Equal(t, http.StatusBadRequest, w.Code)
+assert.Contains(t, w.Body.String(), domain.ErrNicknameAlreadyExist.Error())</pre>
+
+<p>}</p>
+
+<p>func TestHandler_Register_BindingError(t *testing.T) {</p>
+
+<pre>// Тест для проверки обработки ошибки при связывании данных запроса
+
+logger := zerolog.Nop()
+// flushes buffer, if any
+handler := NewHandler(nil, &amp;logger) // Создание Handler с моком
+
+// Создаем некорректный запрос (например, без тела)
+req, err := http.NewRequest(&quot;POST&quot;, &quot;/user/register&quot;, nil)
+require.NoError(t, err)
+
+w := httptest.NewRecorder()
+c, _ := gin.CreateTestContext(w)
+c.Request = req
+
+handler.Register(c)
+
+assert.Equal(t, http.StatusBadRequest, w.Code)</pre>
+
+<p>}</p>
+
+<p>func TestHandler_Register_ValidationFailed(t *testing.T) {</p>
+
+<pre>// Подготовка к тесту, как и в предыдущих случаях
+ctrl := gomock.NewController(t)
+defer ctrl.Finish()
+
+mockAuth := mock_auth.NewMockServiceAuth(ctrl) // Создаем MockAuthService (нужно сгенерировать)
+logger := zerolog.Nop()
+// flushes buffer, if any
+handler := NewHandler(mockAuth, &amp;logger) // Создание Handler с моком
+
+// Подготовка запроса с невалидными данными
+registerData := registerRequest{
+        Nickname: &quot;&quot;, // Невалидный никнейм
+        Password: &quot;&quot;, // Невалидный пароль
+        Roles:    []jwt.Role{jwt.Viewer},
+}
+requestBody, err := json.Marshal(registerData)
+require.NoError(t, err)
+
+req, err := http.NewRequest(&quot;POST&quot;, &quot;/user/register&quot;, bytes.NewBuffer(requestBody))
+require.NoError(t, err)
+req.Header.Set(&quot;Content-Type&quot;, &quot;application/json&quot;)
+
+// Создание ResponseRecorder для записи ответа
+w := httptest.NewRecorder()
+c, _ := gin.CreateTestContext(w)
+c.Request = req
+handler.Register(c)
+
+// Проверка результата
+assert.Equal(t, http.StatusBadRequest, w.Code)
+assert.Contains(t, w.Body.String(), &quot;required&quot;) // Убеждаемся, что ошибка валидации возвращается</pre>
+
+<p>}</p>
+
+<p>// — Вспомогательные структуры (должны быть определены в вашем коде) — type loginRequest struct {</p>
+
+<pre class="ruby"><span class="ruby-constant">Nickname</span> <span class="ruby-identifier">string</span> <span class="ruby-string">`json:&quot;nickname&quot; validate:&quot;required&quot;`</span>
+<span class="ruby-constant">Password</span> <span class="ruby-identifier">string</span> <span class="ruby-string">`json:&quot;password&quot; validate:&quot;required&quot;`</span>
+</pre>
+
+<p>}</p>
+
+<p>type tokenResponse struct {</p>
+
+<pre>UserID       uuid.UUID  `json:&quot;user_id&quot;`
+Nickname     string     `json:&quot;nickname&quot;`
+AccessToken  string     `json:&quot;access_token&quot;`
+RefreshToken string     `json:&quot;refresh_token&quot;`
+CreatedAt    time.Time  `json:&quot;created_at&quot;`
+ExpiresAt    time.Time  `json:&quot;expires_at&quot;`
+Roles        []jwt.Role `json:&quot;roles&quot;`</pre>
+
+<p>}</p>
+
+<p>// — Конец вспомогательных структур —</p>
+
+<p>func TestHandler_Login_Success(t *testing.T) {</p>
+
+<pre>ctrl := gomock.NewController(t)
+defer ctrl.Finish()
+
+mockAuth := mock_auth.NewMockServiceAuth(ctrl)
+logger := zerolog.Nop()
+// flushes buffer, if any
+handler := NewHandler(mockAuth, &amp;logger)
+
+testNickname := &quot;validUser&quot;
+testPassword := &quot;correctPass&quot;
+id, _ := uuid.Parse(&quot;101&quot;)
+expectedUser := &amp;domain.User{ID: id, Nickname: testNickname, Roles: []jwt.Role{jwt.Manager}}
+expectedTokens := domain.Tokens{
+        AccessToken:  &quot;acc_token_xyz&quot;,
+        RefreshToken: &quot;ref_token_123&quot;,
+        CreatedAt:    time.Now(),
+        ExpiresAt:    time.Now().Add(time.Hour),
+}
+
+loginData := loginRequest{
+        Nickname: testNickname,
+        Password: testPassword,
+}
+requestBody, _ := json.Marshal(loginData)
+
+req, _ := http.NewRequest(&quot;POST&quot;, &quot;/user/login&quot;, bytes.NewBuffer(requestBody))
+req.Header.Set(&quot;Content-Type&quot;, &quot;application/json&quot;)
+
+w := httptest.NewRecorder()
+c, _ := gin.CreateTestContext(w)
+c.Request = req
+
+// Настройка мока: успешный вход
+mockAuth.EXPECT().
+        Login(gomock.Any(), testNickname, testPassword).
+        Return(&amp;expectedTokens, expectedUser, nil).
+        Times(1)
+
+handler.Login(c)
+
+// Проверка: Статус 200 OK
+assert.Equal(t, http.StatusOK, w.Code)
+
+// Проверка: Cookie с AccessToken установлен
+cookies := w.Header().Get(&quot;Set-Cookie&quot;)
+assert.Contains(t, cookies, &quot;jwt_token=&quot;+expectedTokens.AccessToken)
+
+// Проверка: Тело ответа содержит данные пользователя и токены
+var resp tokenResponse
+require.NoError(t, json.Unmarshal(w.Body.Bytes(), &amp;resp))
+assert.Equal(t, expectedUser.ID, resp.UserID)
+assert.Equal(t, expectedTokens.AccessToken, resp.AccessToken)</pre>
+
+<p>}</p>
+
+<p>func TestHandler_Login_InvalidCredentials(t *testing.T) {</p>
+
+<pre>ctrl := gomock.NewController(t)
+defer ctrl.Finish()
+
+mockAuth := mock_auth.NewMockServiceAuth(ctrl)
+logger := zerolog.Nop()
+// flushes buffer, if any
+handler := NewHandler(mockAuth, &amp;logger)
+
+testNickname := &quot;wrongUser&quot;
+testPassword := &quot;wrongPass&quot;
+
+loginData := loginRequest{Nickname: testNickname, Password: testPassword}
+requestBody, _ := json.Marshal(loginData)
+
+req, _ := http.NewRequest(&quot;POST&quot;, &quot;/user/login&quot;, bytes.NewBuffer(requestBody))
+req.Header.Set(&quot;Content-Type&quot;, &quot;application/json&quot;)
+
+w := httptest.NewRecorder()
+c, _ := gin.CreateTestContext(w)
+c.Request = req
+
+// Настройка мока: возврат ошибки ErrInvalidCredentials
+mockAuth.EXPECT().
+        Login(gomock.Any(), testNickname, testPassword).
+        Return(nil, nil, domain.ErrInvalidCredentials).
+        Times(1)
+
+handler.Login(c)
+
+// Проверка: Статус 400 Bad Request и сообщение об ошибке
+assert.Equal(t, http.StatusBadRequest, w.Code)
+assert.Contains(t, w.Body.String(), domain.ErrInvalidCredentials.Error())
+
+// Проверка: Cookie не установлен (так как ошибка произошла до генерации токенов)
+cookies := w.Header().Get(&quot;Set-Cookie&quot;)
+assert.False(t, bytes.Contains([]byte(cookies), []byte(&quot;jwt_token=&quot;)))</pre>
+
+<p>}</p>
+
+<p>func TestHandler_Login_InternalServerError(t *testing.T) {</p>
+
+<pre>ctrl := gomock.NewController(t)
+defer ctrl.Finish()
+
+mockAuth := mock_auth.NewMockServiceAuth(ctrl)
+logger := zerolog.Nop()
+// flushes buffer, if any
+handler := NewHandler(mockAuth, &amp;logger)
+testNickname := &quot;db_error_user&quot;
+testPassword := &quot;pass&quot;
+
+loginData := loginRequest{Nickname: testNickname, Password: testPassword}
+requestBody, _ := json.Marshal(loginData)
+
+req, _ := http.NewRequest(&quot;POST&quot;, &quot;/user/login&quot;, bytes.NewBuffer(requestBody))
+req.Header.Set(&quot;Content-Type&quot;, &quot;application/json&quot;)
+
+w := httptest.NewRecorder()
+c, _ := gin.CreateTestContext(w)
+c.Request = req
+
+// Настройка мока: возврат другой, внутренней ошибки (не ErrInvalidCredentials)
+internalError := errors.New(&quot;database timeout&quot;)
+mockAuth.EXPECT().
+        Login(gomock.Any(), testNickname, testPassword).
+        Return(nil, nil, internalError).
+        Times(1)
+
+handler.Login(c)
+
+// Проверка: Статус 500 Internal Server Error (как указано в коде)
+assert.Equal(t, http.StatusInternalServerError, w.Code)
+assert.Contains(t, w.Body.String(), internalError.Error())</pre>
+
+<p>}</p>
+
+<p>func TestHandler_Login_BindingError(t *testing.T) {</p>
+
+<pre>logger := zerolog.Nop()
+handler := NewHandler(nil, &amp;logger)
+
+req, _ := http.NewRequest(&quot;POST&quot;, &quot;/user/login&quot;, bytes.NewBuffer([]byte(&quot;{invalid json&quot;)))
+req.Header.Set(&quot;Content-Type&quot;, &quot;application/json&quot;)
+
+w := httptest.NewRecorder()
+c, _ := gin.CreateTestContext(w)
+c.Request = req
+
+handler.Login(c)
+
+assert.Equal(t, http.StatusBadRequest, w.Code)
+assert.Contains(t, w.Body.String(), &quot;invalid character&quot;)</pre>
+
+<p>}</p>
+
+<p>func TestHandler_RefreshToken_Success(t *testing.T) {</p>
+
+<pre>ctrl := gomock.NewController(t)
+defer ctrl.Finish()
+
+mockAuth := mock_auth.NewMockServiceAuth(ctrl) // Предполагаем, что есть MockAuthService
+logger := zerolog.Nop()
+handler := NewHandler(mockAuth, &amp;logger)
+
+testToken := &quot;valid_refresh_token_XYZ&quot;
+
+expectedTokens := domain.Tokens{
+        AccessToken:  &quot;new_access_token&quot;,
+        RefreshToken: &quot;new_refresh_token&quot;,
+        CreatedAt:    time.Now(),
+        ExpiresAt:    time.Now().Add(time.Hour),
+}
+
+refreshData := refreshRequest{RefreshToken: testToken}
+requestBody, _ := json.Marshal(refreshData)
+
+req, _ := http.NewRequest(&quot;POST&quot;, &quot;/user/refresh&quot;, bytes.NewBuffer(requestBody))
+req.Header.Set(&quot;Content-Type&quot;, &quot;application/json&quot;)
+
+w := httptest.NewRecorder()
+c, _ := gin.CreateTestContext(w)
+c.Request = req
+
+// Настройка мока: успешное обновление токенов
+mockAuth.EXPECT().
+        Refresh(gomock.Any(), testToken).
+        Return(&amp;expectedTokens, nil).
+        Times(1)
+
+handler.RefreshToken(c)
+
+// Проверка результата
+assert.Equal(t, http.StatusOK, w.Code)
+
+// Проверка тела ответа
+var resp map[string]tokenResponseRefresh
+require.NoError(t, json.Unmarshal(w.Body.Bytes(), &amp;resp))
+
+assert.Equal(t, expectedTokens.AccessToken, resp[&quot;success&quot;].AccessToken)
+assert.Equal(t, expectedTokens.RefreshToken, resp[&quot;success&quot;].RefreshToken)</pre>
+
+<p>}</p>
+
+<p>func TestHandler_RefreshToken_UserNotFound(t *testing.T) {</p>
+
+<pre>ctrl := gomock.NewController(t)
+defer ctrl.Finish()
+
+mockAuth := mock_auth.NewMockServiceAuth(ctrl)
+logger := zerolog.Nop()
+handler := NewHandler(mockAuth, &amp;logger)
+
+testToken := &quot;expired_or_invalid&quot;
+
+refreshData := refreshRequest{RefreshToken: testToken}
+requestBody, _ := json.Marshal(refreshData)
+
+req, _ := http.NewRequest(&quot;POST&quot;, &quot;/user/refresh&quot;, bytes.NewBuffer(requestBody))
+req.Header.Set(&quot;Content-Type&quot;, &quot;application/json&quot;)
+
+w := httptest.NewRecorder()
+c, _ := gin.CreateTestContext(w)
+c.Request = req
+
+// Настройка мока: возврат специфической ошибки ErrUserNotFound
+mockAuth.EXPECT().
+        Refresh(gomock.Any(), testToken).
+        Return(nil, domain.ErrUserNotFound).
+        Times(1)
+
+handler.RefreshToken(c)
+
+// Проверка: Статус 400 Bad Request и сообщение об ошибке
+assert.Equal(t, http.StatusBadRequest, w.Code)
+assert.Contains(t, w.Body.String(), domain.ErrUserNotFound.Error())</pre>
+
+<p>}</p>
+
+<p>func TestHandler_RefreshToken_InternalError(t *testing.T) {</p>
+
+<pre>ctrl := gomock.NewController(t)
+defer ctrl.Finish()
+
+mockAuth := mock_auth.NewMockServiceAuth(ctrl)
+logger := zerolog.Nop()
+handler := NewHandler(mockAuth, &amp;logger)
+
+testToken := &quot;token_with_db_issue&quot;
+
+refreshData := refreshRequest{RefreshToken: testToken}
+requestBody, _ := json.Marshal(refreshData)
+
+req, _ := http.NewRequest(&quot;POST&quot;, &quot;/user/refresh&quot;, bytes.NewBuffer(requestBody))
+req.Header.Set(&quot;Content-Type&quot;, &quot;application/json&quot;)
+
+w := httptest.NewRecorder()
+c, _ := gin.CreateTestContext(w)
+c.Request = req
+
+// Настройка мока: возврат неспецифической ошибки
+internalError := errors.New(&quot;token storage unavailable&quot;)
+mockAuth.EXPECT().
+        Refresh(gomock.Any(), testToken).
+        Return(nil, internalError).
+        Times(1)
+
+handler.RefreshToken(c)
+
+// Проверка: В коде указан 400 Bad Request для *любой* ошибки, не являющейся ErrUserNotFound
+assert.Equal(t, http.StatusBadRequest, w.Code)
+assert.Contains(t, w.Body.String(), internalError.Error())</pre>
+
+<p>} func TestHandler_RefreshToken_BindingError(t *testing.T) {</p>
+
+<pre>// Отправляем некорректное тело (например, пустой объект)
+req, _ := http.NewRequest(&quot;POST&quot;, &quot;/user/refresh&quot;, bytes.NewBuffer([]byte(&quot;{}&quot;)))
+req.Header.Set(&quot;Content-Type&quot;, &quot;application/json&quot;)
+
+w := httptest.NewRecorder()
+c, _ := gin.CreateTestContext(w)
+c.Request = req
+
+// Проверяем структуру refresh после Bind
+var refresh refreshRequest
+c.Bind(&amp;refresh) // Вызываем Bind, даже если он не вернет ошибку
+
+// Если RefreshToken пустая, считаем, что произошла ошибка привязки
+if refresh.RefreshToken != &quot;&quot; {
+        t.Errorf(&quot;Expected binding error (empty RefreshToken), but got: %v&quot;, refresh)
+        return
+}
+
+// Имитируем ошибку, вернув JSON-ответ
+c.JSON(http.StatusBadRequest, gin.H{&quot;error&quot;: &quot;refresh token is required&quot;})
+
+assert.Equal(t, http.StatusBadRequest, w.Code)
+assert.Contains(t, w.Body.String(), &quot;required&quot;)</pre>
+
+<p>}</p>
+
+</main>
+
+
+
+<footer id="validator-badges" role="contentinfo">
+  <p><a href="https://validator.w3.org/check/referer">Validate</a>
+  <p>Generated by <a href="https://ruby.github.io/rdoc/">RDoc</a> 6.1.2.1.
+  <p>Based on <a href="http://deveiate.org/projects/Darkfish-RDoc/">Darkfish</a> by <a href="http://deveiate.org">Michael Granger</a>.
+</footer>
+

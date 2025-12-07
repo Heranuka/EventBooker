@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+<meta charset="UTF-8">
+
+<title>eventBroker.go - RDoc Documentation</title>
+
+<script type="text/javascript">
+  var rdoc_rel_prefix = "../../";
+  var index_rel_prefix = "../../";
+</script>
+
+<script src="../../js/navigation.js" defer></script>
+<script src="../../js/search.js" defer></script>
+<script src="../../js/search_index.js" defer></script>
+<script src="../../js/searcher.js" defer></script>
+<script src="../../js/darkfish.js" defer></script>
+
+<link href="../../css/fonts.css" rel="stylesheet">
+<link href="../../css/rdoc.css" rel="stylesheet">
+
+
+
+
+<body id="top" role="document" class="file">
+<nav role="navigation">
+  <div id="project-navigation">
+    <div id="home-section" role="region" title="Quick navigation" class="nav-section">
+  <h2>
+    <a href="../../index.html" rel="home">Home</a>
+  </h2>
+
+  <div id="table-of-contents-navigation">
+    <a href="../../table_of_contents.html#pages">Pages</a>
+    <a href="../../table_of_contents.html#classes">Classes</a>
+    <a href="../../table_of_contents.html#methods">Methods</a>
+  </div>
+</div>
+
+    <div id="search-section" role="search" class="project-section initially-hidden">
+  <form action="#" method="get" accept-charset="utf-8">
+    <div id="search-field-wrapper">
+      <input id="search-field" role="combobox" aria-label="Search"
+             aria-autocomplete="list" aria-controls="search-results"
+             type="text" name="search" placeholder="Search" spellcheck="false"
+             title="Type to search, Up and Down to navigate, Enter to load">
+    </div>
+
+    <ul id="search-results" aria-label="Search Results"
+        aria-busy="false" aria-expanded="false"
+        aria-atomic="false" class="initially-hidden"></ul>
+  </form>
+</div>
+
+  </div>
+
+  
+
+  <div id="project-metadata">
+    <div id="fileindex-section" class="nav-section">
+  <h3>Pages</h3>
+
+  <ul class="link-list">
+  
+    <li><a href="../../Dockerfile.html">Dockerfile</a>
+  
+    <li><a href="../../Makefile.html">Makefile</a>
+  
+    <li><a href="../../README_md.html">README</a>
+  
+    <li><a href="../../cmd/main_go.html">main.go</a>
+  
+    <li><a href="../../docker-compose_yaml.html">docker-compose.yaml</a>
+  
+    <li><a href="../../go_mod.html">go.mod</a>
+  
+    <li><a href="../../go_sum.html">go.sum</a>
+  
+    <li><a href="../../internal/components/init_go.html">init.go</a>
+  
+    <li><a href="../../internal/config/config_go.html">config.go</a>
+  
+    <li><a href="../../internal/domain/channel_go.html">channel.go</a>
+  
+    <li><a href="../../internal/domain/errors_go.html">errors.go</a>
+  
+    <li><a href="../../internal/domain/event_go.html">event.go</a>
+  
+    <li><a href="../../internal/domain/notification_go.html">notification.go</a>
+  
+    <li><a href="../../internal/domain/status_go.html">status.go</a>
+  
+    <li><a href="../../internal/domain/user_go.html">user.go</a>
+  
+    <li><a href="../../internal/migrations/000001_create_notifications_table_down_sql.html">000001_create_notifications_table.down.sql</a>
+  
+    <li><a href="../../internal/migrations/000001_create_notifications_table_up_sql.html">000001_create_notifications_table.up.sql</a>
+  
+    <li><a href="../../internal/ports/rest/auth/handlers_go.html">handlers.go</a>
+  
+    <li><a href="../../internal/ports/rest/auth/handlers_test_go.html">handlers_test.go</a>
+  
+    <li><a href="../../internal/ports/rest/auth/mocks/mock_go.html">mock.go</a>
+  
+    <li><a href="../../internal/ports/rest/auth/presenters_go.html">presenters.go</a>
+  
+    <li><a href="../../internal/ports/rest/eventBroker/handlers_go.html">handlers.go</a>
+  
+    <li><a href="../../internal/ports/rest/eventBroker/handlers_test_go.html">handlers_test.go</a>
+  
+    <li><a href="../../internal/ports/rest/eventBroker/mocks/mock_go.html">mock.go</a>
+  
+    <li><a href="../../internal/ports/rest/eventBroker/presenters_go.html">presenters.go</a>
+  
+    <li><a href="../../internal/ports/rest/renderer/render_go.html">render.go</a>
+  
+    <li><a href="../../internal/ports/router_go.html">router.go</a>
+  
+    <li><a href="../../internal/service/auth/auth_go.html">auth.go</a>
+  
+    <li><a href="../../internal/service/auth/auth_test_go.html">auth_test.go</a>
+  
+    <li><a href="../../internal/service/auth/mocks/mock_go.html">mock.go</a>
+  
+    <li><a href="../../internal/service/events/events_go.html">events.go</a>
+  
+    <li><a href="../../internal/service/events/events_test_go.html">events_test.go</a>
+  
+    <li><a href="../../internal/service/events/mocks/mock_go.html">mock.go</a>
+  
+    <li><a href="../../internal/service/notificationService/email_ch_go.html">email_ch.go</a>
+  
+    <li><a href="../../internal/service/notificationService/mocks/mock_notification_channel_go.html">mock_notification_channel.go</a>
+  
+    <li><a href="../../internal/service/notificationService/notification_go.html">notification.go</a>
+  
+    <li><a href="../../internal/service/notificationService/telegramm_ch_go.html">telegramm_ch.go</a>
+  
+    <li><a href="../../internal/service/render/render_go.html">render.go</a>
+  
+    <li><a href="../../internal/storage/eventBroker_go.html">eventBroker.go</a>
+  
+    <li><a href="../../internal/storage/init_go.html">init.go</a>
+  
+    <li><a href="../../internal/storage/tokens_go.html">tokens.go</a>
+  
+    <li><a href="../../internal/storage/user_go.html">user.go</a>
+  
+    <li><a href="../../pkg/e/e_go.html">e.go</a>
+  
+    <li><a href="../../pkg/hash/password_go.html">password.go</a>
+  
+    <li><a href="../../pkg/jwt/manager_go.html">manager.go</a>
+  
+    <li><a href="../../pkg/jwt/middleware_go.html">middleware.go</a>
+  
+    <li><a href="../../templates/bookingForm_html.html">bookingForm.html</a>
+  
+    <li><a href="../../templates/bookingList_html.html">bookingList.html</a>
+  
+    <li><a href="../../templates/eventBook_html.html">eventBook.html</a>
+  
+    <li><a href="../../templates/eventCreate_html.html">eventCreate.html</a>
+  
+    <li><a href="../../templates/eventList_html.html">eventList.html</a>
+  
+    <li><a href="../../templates/login_html.html">login.html</a>
+  
+    <li><a href="../../templates/profile_html.html">profile.html</a>
+  
+    <li><a href="../../templates/register_html.html">register.html</a>
+  
+  </ul>
+</div>
+
+  </div>
+</nav>
+
+<main role="main" aria-label="Page internal/storage/eventBroker.go">
+
+<p>package storage</p>
+
+<p>import (</p>
+
+<pre class="ruby"><span class="ruby-string">&quot;context&quot;</span>
+<span class="ruby-string">&quot;database/sql&quot;</span>
+<span class="ruby-string">&quot;errors&quot;</span>
+<span class="ruby-string">&quot;eventBooker/internal/domain&quot;</span>
+<span class="ruby-string">&quot;eventBooker/pkg/e&quot;</span>
+<span class="ruby-string">&quot;fmt&quot;</span>
+<span class="ruby-string">&quot;strings&quot;</span>
+<span class="ruby-string">&quot;time&quot;</span>
+
+<span class="ruby-string">&quot;github.com/google/uuid&quot;</span>
+<span class="ruby-string">&quot;github.com/robfig/cron/v3&quot;</span>
+</pre>
+
+<p>)</p>
+
+<p>type EventService interface {</p>
+
+<pre>Create(ctx context.Context, event *domain.Event) (uuid.UUID, error)
+Get(ctx context.Context, id uuid.UUID) (*domain.Event, error)
+ListEvents(ctx context.Context) ([]domain.Booking, error)
+GetUserNameByID(ctx context.Context, userID uuid.UUID) (string, error)
+GetEmailByUserID(ctx context.Context, userID uuid.UUID) (string, error)
+UpdateUserEmail(ctx context.Context, userID uuid.UUID, email string) error</pre>
+
+<p>}</p>
+
+<p>type BookingService interface {</p>
+
+<pre>BookSeat(ctx context.Context, eventID uuid.UUID, userID uuid.UUID, seatID *int) (uuid.UUID, error)
+Confirm(ctx context.Context, bookingID uuid.UUID, userID uuid.UUID) error
+Cancel(ctx context.Context, bookingID uuid.UUID, userID uuid.UUID) error
+ListBookings(ctx context.Context, eventID uuid.UUID) ([]domain.Booking, error)
+StartExpiredBookingCleanerCron(ctx context.Context, schedule string) error
+CountBookedSeats(ctx context.Context, eventID uuid.UUID) (int, error)
+InsertBookingCancelledEvent(ctx context.Context, event *domain.BookingCancelledEvent) error
+GetContactByBookingID(ctx context.Context, bookingID uuid.UUID) (userEmail string, telegramChatID string, err error)</pre>
+
+<p>}</p>
+
+<p>func (p *Postgres) GetUserNameByID(ctx context.Context, userID uuid.UUID) (string, error) {</p>
+
+<pre>var userName string
+query := `SELECT nickname FROM users WHERE id = $1`
+err := p.db.Master.QueryRowContext(ctx, query, userID).Scan(&amp;userName)
+if err != nil {
+        if err == sql.ErrNoRows {
+                return &quot;&quot;, fmt.Errorf(&quot;user not found&quot;)
+        }
+        return &quot;&quot;, fmt.Errorf(&quot;query error: %w&quot;, err)
+}
+return userName, nil</pre>
+
+<p>}</p>
+
+<p>func (p *Postgres) Create(ctx context.Context, event *domain.Event) (uuid.UUID, error) {</p>
+
+<pre>var id uuid.UUID
+
+query := `INSERT INTO events(name, date, email, total_seats, requires_payment, booking_ttl)
+      VALUES($1,$2,$3,$4,$5,$6) RETURNING id`
+err := p.db.Master.QueryRowContext(ctx, query,
+        event.Name,
+        event.Date,
+        event.Email,
+        event.TotalSeats,
+        event.RequiresPayment,
+        event.BookingTTL,
+).Scan(&amp;id)
+if err != nil {
+        return uuid.Nil, e.Wrap(&quot;storage/eventBroker/Create&quot;, err)
+}
+return id, nil</pre>
+
+<p>}</p>
+
+<p>// Cancel отменяет (помечает как deleted) бронирование с указанным id</p>
+
+<p>// Get возвращает событие по ID func (p *Postgres) Get(ctx context.Context, id uuid.UUID) (*domain.Event, error) {</p>
+
+<pre>var event domain.Event
+
+query := `SELECT id, name, date, email, total_seats, requires_payment, booking_ttl FROM events WHERE id = $1`
+err := p.db.Master.QueryRowContext(ctx, query, id).Scan(
+        &amp;event.ID,
+        &amp;event.Name,
+        &amp;event.Date,
+        &amp;event.Email,
+        &amp;event.TotalSeats,
+        &amp;event.RequiresPayment,
+        &amp;event.BookingTTL,
+)
+if err != nil {
+        if errors.Is(err, sql.ErrNoRows) {
+                return nil, e.ErrNotFound
+        }
+        return nil, e.Wrap(&quot;storage/eventBroker/Get&quot;, err)
+}
+
+return &amp;event, nil</pre>
+
+<p>}</p>
+
+<p>func (p *Postgres) Cancel(ctx context.Context, bookingID uuid.UUID, userID uuid.UUID) error {</p>
+
+<pre>// Добавляем проверку user_id = $2, чтобы пользователь мог изменять только свои брони
+query := `UPDATE bookings 
+  SET status = &#39;canceled&#39;, updated_at = NOW()
+  WHERE id = $1 AND user_id = $2 AND status = &#39;pending&#39;`
+
+result, err := p.db.Master.ExecContext(ctx, query, bookingID, userID)
+if err != nil {
+        return e.Wrap(&quot;storage/eventBroker/Cancel&quot;, err)
+}
+
+rowsAffected, err := result.RowsAffected()
+if err != nil {
+        return fmt.Errorf(&quot;failed to get number of affected rows: %w&quot;, err)
+}
+
+if rowsAffected == 0 {
+        return e.ErrNotFound
+}
+
+return nil</pre>
+
+<p>}</p>
+
+<p>func (p *Postgres) Confirm(ctx context.Context, bookingID uuid.UUID, userID uuid.UUID) error {</p>
+
+<pre>// Аналогично, проверяем, что бронирование принадлежит userID и статус pending
+query := `UPDATE bookings
+      SET status = &#39;confirmed&#39;, paid_at = NOW(), updated_at = NOW()
+      WHERE id = $1 AND user_id = $2 AND status = &#39;pending&#39;`
+result, err := p.db.Master.ExecContext(ctx, query, bookingID, userID)
+if err != nil {
+        return e.Wrap(&quot;storage/eventBroker/Confirm/ExecContext&quot;, err)
+}
+
+rowsAffected, err := result.RowsAffected()
+if err != nil {
+        return err
+}
+if rowsAffected == 0 {
+        return e.ErrNotFound
+}
+
+return nil</pre>
+
+<p>} func (p *Postgres) BookSeat(ctx context.Context, eventID uuid.UUID, userID uuid.UUID, seatID *int) (uuid.UUID, error) {</p>
+
+<pre>tx, err := p.db.Master.BeginTx(ctx, nil)
+if err != nil {
+        return uuid.Nil, e.Wrap(&quot;storage/eventBroker/BookSeat/BeginTx&quot;, err)
+}
+
+defer func() {
+        rollbackErr := tx.Rollback()
+        if rollbackErr != nil &amp;&amp; !errors.Is(rollbackErr, sql.ErrTxDone) {
+                p.logger.Error().Err(rollbackErr).Msg(&quot;Failed to rollback transaction&quot;)
+        }
+}()
+
+var bookedSeats int
+// Проверка занятости конкретного места
+if seatID != nil {
+        err = tx.QueryRowContext(ctx, `
+    SELECT COUNT(*) FROM bookings WHERE event_id = $1 AND seat_number = $2 AND status IN (&#39;pending&#39;, &#39;confirmed&#39;)`,
+                eventID, *seatID,
+        ).Scan(&amp;bookedSeats)
+        if err != nil {
+                return uuid.Nil, e.Wrap(&quot;storage/eventBroker/BookSeat/SeatCheck&quot;, err)
+        }
+        if bookedSeats &gt; 0 {
+                return uuid.Nil, e.Wrap(&quot;seat is already booked&quot;, nil)
+        }
+}
+
+var totalSeats int
+err = tx.QueryRowContext(ctx, `SELECT total_seats FROM events WHERE id = $1`, eventID).Scan(&amp;totalSeats)
+if err != nil {
+        return uuid.Nil, e.Wrap(&quot;storage/eventBroker/BookSeat/TotalSeatsQuery&quot;, err)
+}
+
+// Проверка общего числа забронированных мест
+var bookedCount int
+err = tx.QueryRowContext(ctx, `SELECT COUNT(*) FROM bookings WHERE event_id = $1 AND status IN (&#39;pending&#39;, &#39;confirmed&#39;)`, eventID).Scan(&amp;bookedCount)
+if err != nil {
+        return uuid.Nil, e.Wrap(&quot;storage/eventBroker/BookSeat/CountBooked&quot;, err)
+}
+
+if bookedCount &gt;= totalSeats {
+        return uuid.Nil, e.Wrap(&quot;no available seats&quot;, nil)
+}
+
+bookingID := uuid.New()
+_, err = tx.ExecContext(ctx, `
+INSERT INTO bookings(id, event_id, user_id, seat_number, status, created_at, updated_at)
+VALUES ($1, $2, $3, $4, &#39;pending&#39;, NOW(), NOW())`,
+        bookingID, eventID, userID, seatID,
+)
+if err != nil {
+        return uuid.Nil, e.Wrap(&quot;storage/eventBroker/BookSeat/Insert&quot;, err)
+}
+
+if err := tx.Commit(); err != nil {
+        return uuid.Nil, e.Wrap(&quot;storage/eventBroker/BookSeat/Commit&quot;, err)
+}
+
+return bookingID, nil</pre>
+
+<p>}</p>
+
+<p>// List возвращает список бронирований для указанного события func (p *Postgres) ListBookings(ctx context.Context, eventID uuid.UUID) ([]domain.Booking, error) {</p>
+
+<pre>    query := `
+    SELECT id, event_id, user_id, seat_number, status, created_at, updated_at, paid_at
+    FROM bookings
+    WHERE event_id = $1
+    ORDER BY created_at
+`
+    rows, err := p.db.Master.QueryContext(ctx, query, eventID)
+    if err != nil {
+            return nil, e.Wrap(&quot;storage/eventBroker/List/QueryContext&quot;, err)
+    }
+    defer rows.Close()
+
+    var bookings []domain.Booking
+    for rows.Next() {
+            var b domain.Booking
+            var userID sql.NullString
+            var seatNumber sql.NullInt32
+            var paidAt sql.NullTime
+
+            err := rows.Scan(
+                    &amp;b.ID,
+                    &amp;b.EventID,
+                    &amp;userID,
+                    &amp;seatNumber,
+                    &amp;b.Status,
+                    &amp;b.CreatedAt,
+                    &amp;b.UpdatedAt,
+                    &amp;paidAt,
+            )
+            if err != nil {
+                    return nil, e.Wrap(&quot;storage/eventBroker/List/Rows.Scan&quot;, err)
+            }
+
+            if userID.Valid {
+                    uid, err := uuid.Parse(userID.String)
+                    if err == nil {
+                            b.UserID = &amp;uid
+                    }
+            }
+
+            if seatNumber.Valid {
+                    b.SeatNumber = int(seatNumber.Int32)
+            }
+
+            if paidAt.Valid {
+                    b.PaidAt = &amp;paidAt.Time
+            }
+
+            bookings = append(bookings, b)
+    }
+
+    if err := rows.Err(); err != nil {
+            return nil, e.Wrap(&quot;storage/eventBroker/List/rows.Err&quot;, err)
+    }
+
+    return bookings, nil</pre>
+
+<p>}</p>
+
+<p>func (p *Postgres) StartExpiredBookingCleanerCron(ctx context.Context, schedule string) error {</p>
+
+<pre>c := cron.New(cron.WithChain(
+        cron.SkipIfStillRunning(cron.DefaultLogger), // пропуск, если предыдущий запуск ещё идет
+))
+
+_, err := c.AddFunc(schedule, func() {
+        if err := p.cleanExpiredBookings(ctx); err != nil {
+                p.logger.Error().Err(err).Msg(&quot;Error cleaning expired bookings&quot;)
+        } else {
+                p.logger.Info().Msg(&quot;Expired bookings cleaned successfully&quot;)
+        }
+})
+if err != nil {
+        return err
+}
+
+c.Start()
+
+// Ждём отмены контекста (например, сигнала завершения программы)
+&lt;-ctx.Done()
+
+// Завершаем cron с таймаутом до 5 секунд, чтобы дать шанс завершить текущую задачу
+done := make(chan struct{})
+go func() {
+        c.Stop() // Останавливает запуск новых заданий и ждёт завершения текущих
+        close(done)
+}()
+
+select {
+case &lt;-done:
+        p.logger.Info().Msg(&quot;Cron stopped gracefully&quot;)
+case &lt;-time.After(5 * time.Second):
+        p.logger.Warn().Msg(&quot;Timeout waiting for cron to stop&quot;)
+}
+
+return nil</pre>
+
+<p>} func (p *Postgres) cleanExpiredBookings(ctx context.Context) error {</p>
+
+<pre>    query := `
+WITH expired AS (
+  SELECT b.id
+  FROM bookings b
+  JOIN events e ON b.event_id = e.id
+  WHERE b.status = &#39;pending&#39;
+    AND b.created_at + e.booking_ttl &lt; NOW()
+)
+UPDATE bookings
+SET status = &#39;canceled&#39;, updated_at = NOW()
+WHERE id IN (SELECT id FROM expired);</pre>
+
+<p>`</p>
+
+<pre>_, err := p.db.Master.ExecContext(ctx, query)
+return err</pre>
+
+<p>}</p>
+
+<p>func (p *Postgres) ListEvents(ctx context.Context) ([]domain.Event, error) {</p>
+
+<pre>    query := `
+    SELECT id, name, date, total_seats, requires_payment, booking_ttl, created_at, updated_at
+    FROM events
+    ORDER BY date
+`
+    rows, err := p.db.Master.QueryContext(ctx, query)
+    if err != nil {
+            return nil, e.Wrap(&quot;storage/eventHandler/ListEvents/QueryContext&quot;, err)
+    }
+    defer rows.Close()
+
+    var events []domain.Event
+    for rows.Next() {
+            var ev domain.Event
+            var bookingTTLStr string
+
+            err := rows.Scan(
+                    &amp;ev.ID,
+                    &amp;ev.Name,
+                    &amp;ev.Date,
+                    &amp;ev.TotalSeats,
+                    &amp;ev.RequiresPayment,
+                    &amp;bookingTTLStr,
+                    &amp;ev.CreatedAt,
+                    &amp;ev.UpdatedAt,
+            )
+            if err != nil {
+                    return nil, e.Wrap(&quot;storage/eventHandler/ListEvents/Rows.Scan&quot;, err)
+            }
+
+            dur, err := time.ParseDuration(parsePgIntervalToDuration(bookingTTLStr))
+            if err != nil {
+                    return nil, e.Wrap(&quot;storage/eventHandler/ListEvents/ParseDuration&quot;, err)
+            }
+            ev.BookingTTL = domain.PgDuration{Duration: dur}
+
+            events = append(events, ev)
+    }
+    if err := rows.Err(); err != nil {
+            return nil, e.Wrap(&quot;storage/eventHandler/ListEvents/rows.Err&quot;, err)
+    }
+    return events, nil</pre>
+
+<p>} func parsePgIntervalToDuration(s string) string {</p>
+
+<pre>parts := strings.Split(s, &quot;:&quot;)
+if len(parts) == 3 {
+        return fmt.Sprintf(&quot;%sh%sm%ss&quot;, parts[0], parts[1], parts[2])
+}
+return s</pre>
+
+<p>}</p>
+
+<p>func (p *Postgres) CountBookedSeats(ctx context.Context, eventID uuid.UUID) (int, error) {</p>
+
+<pre>    var count int
+    query := `
+    SELECT COUNT(*) 
+    FROM bookings 
+    WHERE event_id = $1 AND status IN (&#39;pending&#39;, &#39;confirmed&#39;)
+`
+    err := p.db.Master.QueryRowContext(ctx, query, eventID).Scan(&amp;count)
+    if err != nil {
+            return 0, fmt.Errorf(&quot;CountBookedSeats query error: %w&quot;, err)
+    }
+    return count, nil</pre>
+
+<p>}</p>
+
+<p>func (p *Postgres) InsertBookingCancelledEvent(ctx context.Context, event *domain.BookingCancelledEvent) error {</p>
+
+<pre>    query := `
+    INSERT INTO booking_cancelled_events (booking_id, user_id, user_email, telegram_chat_id, cancelled_at)
+    VALUES ($1, $2, $3, $4, $5)
+`
+    _, err := p.db.Master.ExecContext(ctx, query,
+            event.BookingID,
+            event.UserID,
+            event.UserEmail,
+            event.TelegramChatID,
+            event.CancelledAt,
+    )
+    if err != nil {
+            return e.Wrap(&quot;storage/InsertBookingCancelledEvent&quot;, err)
+    }
+    return nil</pre>
+
+<p>}</p>
+
+<p>func (p *Postgres) GetContactByBookingID(ctx context.Context, bookingID uuid.UUID) (userEmail string, telegramChatID string, err error) {</p>
+
+<pre>    query := `
+    SELECT u.email, u.telegram_id
+    FROM bookings b
+    JOIN users u ON b.user_id = u.id
+    WHERE b.id = $1
+    LIMIT 1
+`
+    // Объявляем sql.NullString для безопасного сканирования nullable полей
+    var email sql.NullString
+    var telegramID sql.NullString
+
+    err = p.db.Master.QueryRowContext(ctx, query, bookingID).Scan(&amp;email, &amp;telegramID)
+    if err != nil {
+            return &quot;&quot;, &quot;&quot;, e.Wrap(&quot;storage/GetContactByBookingID&quot;, err)
+    }
+
+    if email.Valid {
+            userEmail = email.String
+    }
+    if telegramID.Valid {
+            telegramChatID = telegramID.String
+    }
+    return userEmail, telegramChatID, nil</pre>
+
+<p>}</p>
+
+<p>func (p *Postgres) GetEmailByUserID(ctx context.Context, userID uuid.UUID) (string, error) {</p>
+
+<pre>var email sql.NullString
+query := `SELECT email FROM users WHERE id = $1`
+err := p.db.Master.QueryRowContext(ctx, query, userID).Scan(&amp;email)
+if err != nil {
+        return &quot;&quot;, err
+}
+if email.Valid {
+        return email.String, nil
+}
+return &quot;&quot;, nil</pre>
+
+<p>}</p>
+
+<p>func (p *Postgres) UpdateUserEmail(ctx context.Context, userID uuid.UUID, email string) error {</p>
+
+<pre>query := `UPDATE users SET email = $1, updated_at = NOW() WHERE id = $2`
+_, err := p.db.Master.ExecContext(ctx, query, email, userID)
+return err</pre>
+
+<p>}</p>
+
+</main>
+
+
+
+<footer id="validator-badges" role="contentinfo">
+  <p><a href="https://validator.w3.org/check/referer">Validate</a>
+  <p>Generated by <a href="https://ruby.github.io/rdoc/">RDoc</a> 6.1.2.1.
+  <p>Based on <a href="http://deveiate.org/projects/Darkfish-RDoc/">Darkfish</a> by <a href="http://deveiate.org">Michael Granger</a>.
+</footer>
+
